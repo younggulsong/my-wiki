@@ -88,6 +88,12 @@ The notes use `[[wikilink]]` syntax and are **[Obsidian](https://obsidian.md)-re
 
 > 노트는 `[[위키링크]]` 문법을 쓰며 **[Obsidian](https://obsidian.md)에서 바로 열린다** — 저장소를 볼트로 열면 인터랙티브 그래프와 백링크를 쓸 수 있다. GitHub에서는 [`wiki/index.md`](wiki/index.md)나 위 도메인 MOC부터 링크를 따라가면 된다.
 
+## Credits · 크레딧
+
+The pattern behind this wiki — an LLM that **incrementally builds and maintains** a persistent, interlinked knowledge base, instead of re-deriving everything from raw documents via RAG — comes from Andrej Karpathy's **[LLM Wiki](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f)** idea file. This repo is one personal instantiation of that idea.
+
+> 이 위키의 바탕이 된 패턴 — RAG로 매번 원본에서 답을 다시 만들지 않고, LLM이 상호링크된 지식 베이스를 **점진적으로 쌓고 유지**한다는 아이디어 — 은 Andrej Karpathy의 **[LLM Wiki](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f)** 아이디어 파일에서 왔다. 이 저장소는 그 아이디어를 개인용으로 구체화한 하나의 사례다.
+
 ## License · 라이선스
 
 The notes and text are licensed under [**CC BY 4.0**](LICENSE) — share and adapt freely, just credit the source.

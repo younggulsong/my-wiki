@@ -6,6 +6,7 @@
 
 > 설계 배경과 의사결정 근거는 `docs/superpowers/specs/2026-06-26-llm-knowledge-wiki-design.md` 참고.
 > 이 가이드는 사용자와 LLM이 함께 진화시킨다. 규칙이 바뀌면 여기만 고친다.
+> 이 위키는 Andrej Karpathy의 "LLM Wiki" 패턴([gist](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f))을 개인용으로 구체화한 것이다.
 
 ---
 
