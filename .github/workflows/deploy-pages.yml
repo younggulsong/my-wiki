@@ -1,0 +1,87 @@
+name: Deploy wiki to GitHub Pages
+
+# Builds the vault into a Quartz static site and publishes it to GitHub Pages.
+# Quartz is fetched at build time, so this repo stays a clean Obsidian vault —
+# the only site-related file committed is this workflow.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout vault
+        uses: actions/checkout@v4
+
+      - name: Fetch Quartz (v4.5.2)
+        run: git clone --depth 1 --branch v4.5.2 https://github.com/jackyzha0/quartz.git .quartz-build
+
+      - name: Assemble site content
+        run: |
+          mkdir -p .quartz-build/content
+          cp -R "wiki/concepts" .quartz-build/content/concepts
+          cp -R "wiki/moc"      .quartz-build/content/moc
+          cp -R "wiki/sources"  .quartz-build/content/sources
+          cp "wiki/index.md"    .quartz-build/content/catalog.md
+          cat > .quartz-build/content/index.md <<'EOF'
+          ---
+          title: my-wiki
+          ---
+          A personal knowledge base an LLM writes and maintains — atomic notes, each one concept, cross-linked into the graph you can explore from the sidebar.
+
+          - **[Full catalog](catalog)** — every note with a one-line summary
+          - Domain maps: [[AI — MOC|AI]] · [[Art — MOC|Art]] · [[Semiconductor — MOC|Semiconductor]] · [[Healthcare — MOC|Healthcare]]
+
+          Source and workflow: [github.com/younggulsong/my-wiki](https://github.com/younggulsong/my-wiki)
+          EOF
+
+      - name: Configure Quartz
+        run: |
+          cd .quartz-build
+          perl -i -pe 's/pageTitle: "Quartz 4"/pageTitle: "my-wiki"/' quartz.config.ts
+          perl -i -pe 's{baseUrl: "quartz.jzhao.xyz"}{baseUrl: "younggulsong.github.io/my-wiki"}' quartz.config.ts
+          perl -i -0pe 's/analytics:\s*\{\s*provider:\s*"plausible",?\s*\}/analytics: null/s' quartz.config.ts
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Build static site
+        run: |
+          cd .quartz-build
+          npm ci
+          npx quartz build
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+        with:
+          enablement: true
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: .quartz-build/public
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

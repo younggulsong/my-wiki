@@ -13,6 +13,10 @@
   <img alt="maintainer" src="https://img.shields.io/badge/written_by-Claude_Code-d97706">
 </p>
 
+**🌐 Browse it online → [younggulsong.github.io/my-wiki](https://younggulsong.github.io/my-wiki)** — interactive graph, backlinks, and full-text search.
+
+**🌐 웹에서 보기 → [younggulsong.github.io/my-wiki](https://younggulsong.github.io/my-wiki)** — 인터랙티브 그래프·백링크·전문 검색.
+
 ---
 
 ## What it is · 무엇인가
