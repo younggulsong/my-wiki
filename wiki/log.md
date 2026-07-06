@@ -243,7 +243,10 @@
 - 세부 갱신: 각 개념 노트의 본문 산문과 `## 관계` 섹션에 해당 미학 개념이 실제 미술사에서 어떻게 사조([[Realism]], [[Cubism]], [[Romanticism]], [[Pop Art]], [[Conceptual Art]] 등), 작가, 대표 작품과 결합하여 전개되었는지 교차 링크 및 설명 문장 추가.
 
 ## [2026-06-28] ingest | trend_sensor — auto_trader (퀀트 투자 시스템)
+- 신규 개념: [[Factor Investing]], [[Maximum Drawdown]], [[Calmar Ratio]], [[Shannon's Demon]], [[Volatility Breakout]], [[Market Regime Filter]], [[Drawdown Protection]], [[Value Trap]], [[Publication Lag]], [[Backtesting]]
 - source: [[trend_sensor — auto_trader]] (KRX·Upbit 퀀트 백테스트·실전 운용 시스템)
+- [[Investing — MOC]] 읽는 길 신설 (퀀트 전략 구축·복합 포트폴리오 줄기)
+- [[index]] 갱신 (개념 — Investing 섹션 신설)
 
 ## [2026-06-28] ingest | 투자 전반 지식 대규모 확장 (40개 신규)
 - **시장 이론**: [[Efficient Market Hypothesis]], [[Reflexivity]], [[Risk Premium]], [[Behavioral Finance]], [[Alpha]]

@@ -2,7 +2,7 @@
 
 > 위키 전체 카탈로그. 각 페이지 = `[[링크]] — 한 줄 요약`. **ingest마다 갱신**한다.
 > 형식·규칙은 `WIKI_GUIDE.md` §7.1 참고.
-> 도메인 지도: [[AI — MOC]] · [[Healthcare — MOC]] · [[Semiconductor — MOC]] · [[Automation — MOC]] · [[Physics — MOC]] · [[Art — MOC]]
+> 도메인 지도: [[AI — MOC]] · [[Healthcare — MOC]] · [[Semiconductor — MOC]] · [[Automation — MOC]] · [[Physics — MOC]] · [[Investing — MOC]] · [[Art — MOC]]
 
 ## 개념 — AI
 
@@ -307,6 +307,89 @@
 - [[The Great Wave off Kanagawa]] — 호쿠사이가 후지산 연작에서 바다 파도를 극화한 우키요에 판화 (1831년경)
 - [[어디서 무엇이 되어 다시 만나랴]] — 김환기가 점의 반복으로 우주적 서정을 구현한 점화 대표작 (1970)
 - [[Infinity Mirror Rooms]] — 야요이 쿠사마가 거울과 조명으로 무한 반복 공간을 구현한 설치 연작 (1965~)
+
+## 개념 — Investing
+
+### 시장 이론
+- [[Efficient Market Hypothesis]] — 시장 가격은 모든 정보를 즉각 반영해 초과 수익이 불가능하다는 이론 (EMH)
+- [[Reflexivity]] — 투자자 인식이 가격을 바꾸고, 가격이 펀더멘탈을 바꾸는 양방향 피드백 (소로스)
+- [[Risk Premium]] — 위험 자산이 무위험 자산보다 높은 수익을 내는 보상
+- [[Behavioral Finance]] — 투자자의 인지 편향으로 시장 이상 현상을 설명하는 분야
+- [[Alpha]] — 시장 리스크 통제 후 남는 전략의 고유한 초과 수익
+
+### 포트폴리오 이론
+- [[Modern Portfolio Theory]] — 기대 수익·공분산으로 최적 포트폴리오를 도출하는 Markowitz 이론 (MPT)
+- [[Diversification]] — 서로 다르게 움직이는 자산 분산 투자로 포트폴리오 변동성을 낮추는 원리
+- [[Correlation]] — 두 자산 수익률이 얼마나 비슷하게 움직이는지를 -1~+1로 측정
+- [[Asset Allocation]] — 전체 자산을 자산군별로 어떤 비율로 배분할지 결정하는 프레임워크
+- [[Shannon's Demon]] — 저상관 자산을 리밸런싱하면 단순 보유보다 장기 수익이 높아지는 현상
+- [[Rebalancing]] — 목표 비중에서 벗어난 포트폴리오를 되돌리는 행위 — "오른 것을 팔고 내린 것을 산다"
+
+### 투자 전략
+- [[Value Investing]] — 내재 가치보다 낮은 자산을 매수해 수렴을 기다리는 철학 (그레이엄·버핏)
+- [[Growth Investing]] — 미래 성장률에 베팅하는 투자 방식 (GARP 포함)
+- [[Momentum Investing]] — 최근 수익률 좋은 자산이 계속 좋을 경향을 활용하는 전략
+- [[Trend Following]] — 이동평균·채널 돌파 신호로 추세 방향에 기계적으로 포지션을 잡는 전략
+- [[Factor Investing]] — 가치·퀄리티·성장·모멘텀 팩터로 종목을 선별하는 정량 투자
+- [[Volatility Breakout]] — 전 기간 변동성의 k배 돌파 시 진입하는 추세 추종 전략 (암호화폐)
+- [[Mean Reversion]] — 극단적으로 오르내린 자산이 장기적으로 역사적 평균으로 돌아오는 경향
+
+### 밸류에이션
+- [[Intrinsic Value]] — 기업의 미래 현금 창출 능력을 현재 가치로 환산한 내재 가치
+- [[Discounted Cash Flow]] — 미래 현금 흐름을 할인율로 현재 가치화하는 밸류에이션 방법 (DCF)
+- [[Free Cash Flow]] — 영업 현금에서 자본 지출을 뺀 기업이 실제 자유롭게 쓸 수 있는 현금 (FCF)
+- [[Price-to-Earnings Ratio]] — 주가를 주당 순이익으로 나눈 대표 밸류에이션 지표 (PER/PEG)
+- [[Return on Equity]] — 주주 자본 대비 순이익 비율 — 자본 효율성의 핵심 측정 (ROE)
+
+### 기업 분석
+- [[Economic Moat]] — 경쟁자 진입을 막는 지속적 경쟁 우위 (네트워크 효과·전환 비용·브랜드 등)
+- [[Capital Allocation]] — 기업이 FCF를 재투자·배당·자사주매입 중 어디에 배분할지 결정하는 행위
+- [[Market Capitalization]] — 주가 × 발행 주식 수 — 소형주·대형주 구분 기준 (시가총액)
+
+### 성과 지표
+- [[Maximum Drawdown]] — 특정 기간 고점 대비 최대 손실 폭 (MDD)
+- [[Calmar Ratio]] — CAGR / MDD, 리스크 조정 수익률의 실전 기준
+- [[Sharpe Ratio]] — 초과 수익을 표준편차로 나눈 리스크 조정 성과 지표
+- [[Real Return]] — 명목 수익률에서 인플레이션을 제거한 실질 구매력 기준 성과
+
+### 리스크 관리
+- [[Beta]] — 개별 자산이 시장 전체와 얼마나 동조해 움직이는지 측정하는 계수
+- [[Volatility (Finance)]] — 자산 가격의 변동 폭 — 리스크의 기본 정량화
+- [[Drawdown Protection]] — 포트폴리오가 임계 낙폭 도달 시 신규 매수를 차단하는 방어 메커니즘
+- [[Market Regime Filter]] — 이동평균 기반으로 Bull/Bear를 구분해 Bear 국면에서 진입을 차단
+- [[Stop Loss]] — 개별 포지션의 최대 손실을 미리 정해 자동 청산하는 규칙 (손절)
+- [[Value Trap]] — PER·PBR 지표상 저평가처럼 보이지만 실제 가치가 하락 중인 함정 종목
+- [[Leverage]] — 차입금으로 자기 자본 이상 투자 — 수익과 손실을 동시에 증폭
+- [[Liquidity]] — 가격 충격 없이 원하는 크기의 거래를 실행할 수 있는 시장 능력
+
+### 포지션 관리
+- [[Position Sizing]] — 개별 거래에 얼마나 투자할지 결정하는 방법론
+- [[Kelly Criterion]] — 장기 복리를 수학적으로 최대화하는 최적 배팅 비율 공식
+
+### 행동 경제학
+- [[Loss Aversion]] — 손실 고통이 이익 기쁨의 2배 — 처분 효과의 심리적 원인
+- [[Herding]] — 다수의 행동을 따라가는 군집 경향 — 버블·패닉의 자기강화 메커니즘
+- [[Overconfidence]] — 자신의 지식·예측 능력을 실제보다 과대평가하는 인지 편향
+
+### 매크로
+- [[Business Cycle]] — 경제 활동의 확장·정점·수축·저점 순환 패턴 (4~7년)
+- [[Interest Rate]] — 자금 비용 — 모든 자산 가치에 영향을 주는 가장 중요한 단일 변수
+- [[Inflation]] — 물가 수준의 지속적 상승 — 실질 수익률을 잠식하는 핵심 변수
+- [[Yield Curve]] — 만기별 채권 수익률 곡선 — 역전은 경기 침체의 강력한 선행 신호
+- [[Market Cycle]] — 주식 시장이 Bull·Bear를 반복하는 패턴 — 심리와 Reflexivity가 증폭
+
+### 장기 투자 원칙
+- [[Compound Interest]] — 이익에 다시 이익이 붙는 기하급수적 성장 — 장기 투자의 핵심 엔진
+- [[Real Return]] — 인플레이션 차감 실질 수익률
+- [[Dollar Cost Averaging]] — 정기 분할 매수로 타이밍 위험을 낮추는 방법 (DCA)
+- [[Margin of Safety]] — 내재 가치보다 충분히 낮게 매수하는 원칙 — 추정 오류와 악재의 완충
+
+### 데이터 · 백테스트 설계
+- [[Backtesting]] — 과거 데이터로 전략을 시뮬레이션해 수익성·리스크를 추정하는 방법론
+- [[Publication Lag]] — 재무 결과 확정에서 실제 공시까지의 지연 — 룩어헤드 편향의 주요 원인
+
+### 기타 전략
+- [[Short Selling]] — 주식을 빌려 팔고 하락 후 되사는 하락 베팅 전략 (공매도)
 
 ## 개념 — Automation
 - [[Intent-Based Automation]] — 사용자가 절차를 정의하지 않고 자연어로 상위 목표만 전달하면 자율적으로 도구를 제어하는 패러다임
