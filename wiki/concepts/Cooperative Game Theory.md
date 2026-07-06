@@ -9,7 +9,7 @@ created: 2026-06-28
 updated: 2026-06-28
 builds_on: []
 relates_to: ["[[Shapley Value]]", "[[SHAP]]"]
-sources: ["[[SHAP-based Explanations are Sensitive to Feature Representation]]"]
+sources: ["[[(2025) SHAP-based Explanations are Sensitive to Feature Representation]]"]
 ---
 # Cooperative Game Theory
 
@@ -27,4 +27,4 @@ Cooperative Game Theory는 개인 행동의 경쟁보다 집단 협력의 가치
 - SHAP 기반 설명의 공정성 해석은 이 이론적 기반 위에 서 있다.
 
 ## 출처
-- [[SHAP-based Explanations are Sensitive to Feature Representation]]
+- [[(2025) SHAP-based Explanations are Sensitive to Feature Representation]]

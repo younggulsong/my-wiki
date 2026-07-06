@@ -9,7 +9,7 @@ created: 2026-06-28
 updated: 2026-06-28
 builds_on: ["[[Agentic AI]]", "[[Multi-Agent System]]"]
 relates_to: ["[[Human-in-the-Loop]]", "[[RAG]]", "[[Hallucination]]"]
-sources: ["[[The Role of Agentic AI in Healthcare]]", "[[Agentic AI Systems in the Age of Generative Models]]"]
+sources: ["[[(2026) The Role of Agentic AI in Healthcare]]", "[[(2026) Agentic AI Systems in the Age of Generative Models]]"]
 ---
 # Agentic AI in Healthcare
 
@@ -41,5 +41,5 @@ Collaco et al. (2026) 스코핑 리뷰(7개 연구)에 따르면, 현재 헬스�
 - [[Hallucination]]은 임상 환경에서 치명적이므로 검증 레이어가 필수다.
 
 ## 출처
-- [[The Role of Agentic AI in Healthcare]]
-- [[Agentic AI Systems in the Age of Generative Models]]
+- [[(2026) The Role of Agentic AI in Healthcare]]
+- [[(2026) Agentic AI Systems in the Age of Generative Models]]

@@ -9,7 +9,7 @@ created: 2026-06-28
 updated: 2026-06-28
 builds_on: ["[[Agentic AI]]"]
 relates_to: ["[[Multi-Agent System]]", "[[Context Engineering]]"]
-sources: ["[[From Large AI Models to Agentic AI]]"]
+sources: ["[[(2026) From Large AI Models to Agentic AI]]"]
 ---
 # Model Context Protocol (MCP)
 
@@ -27,4 +27,4 @@ Agentic Web의 맥락에서 MCP는 인터넷이 HTTP로 문서 교환을 표준�
 - [[Context Engineering]]을 다중 에이전트 환경으로 확장한다.
 
 ## 출처
-- [[From Large AI Models to Agentic AI]]
+- [[(2026) From Large AI Models to Agentic AI]]

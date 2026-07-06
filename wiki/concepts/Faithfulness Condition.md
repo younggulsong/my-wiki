@@ -9,7 +9,7 @@ created: 2026-06-30
 updated: 2026-06-30
 builds_on: ["[[Causal Markov Condition]]"]
 relates_to: ["[[Structural Causal Model]]", "[[Causal Inference]]"]
-sources: ["[[Causal Inference with Large Language Model — A Survey]]"]
+sources: ["[[(2025) Causal Inference with Large Language Model — A Survey]]"]
 ---
 # Faithfulness Condition
 
@@ -34,4 +34,4 @@ $$X \rightarrow Y \quad \text{and} \quad X \rightarrow Z \rightarrow Y$$
 - [[Causal Inference]]에서 관찰 데이터를 바탕으로 개입의 효과를 추정하고 반사실을 논증할 수 있는 통계적 신뢰성의 범위를 한계 짓는 선제적 제약이다.
 
 ## 출처
-- [[Causal Inference with Large Language Model — A Survey]]
+- [[(2025) Causal Inference with Large Language Model — A Survey]]

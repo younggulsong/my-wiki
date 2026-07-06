@@ -9,7 +9,7 @@ created: 2026-06-30
 updated: 2026-06-30
 builds_on: []
 relates_to: ["[[Confounder]]", "[[Collider]]", "[[Structural Causal Model]]"]
-sources: ["[[Causal Inference with Large Language Model — A Survey]]"]
+sources: ["[[(2025) Causal Inference with Large Language Model — A Survey]]"]
 ---
 # Mediator
 
@@ -29,4 +29,4 @@ $$X \rightarrow M \rightarrow Y$$
 - 매개변수를 조건부화할 때 그 자체와 결과 사이에 교란 요인이 있으면 백도어 경로가 활성화되어 마치 [[Collider]]를 잘못 조건부화했을 때와 같은 인위적 편향이 나타나므로 정교한 보정이 뒷받침되어야 한다.
 
 ## 출처
-- [[Causal Inference with Large Language Model — A Survey]]
+- [[(2025) Causal Inference with Large Language Model — A Survey]]

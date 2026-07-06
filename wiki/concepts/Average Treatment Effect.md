@@ -30,4 +30,4 @@ $$ATE = \sum_{x} (\mathbb{E}[Y \mid T=1, X=x] - \mathbb{E}[Y \mid T=0, X=x]) P(X
 - [[Propensity Score]] 및 [[Inverse Probability Weighting]]은 관찰 데이터에서 교환가능성을 확보하여 ATE를 편향 없이 추정하기 위해 사용되는 핵심 방법론들이다.
 
 ## 출처
-- [[Causal Inference with Large Language Model — A Survey]]
+- [[(2025) Causal Inference with Large Language Model — A Survey]]

@@ -3,7 +3,7 @@ type: moc
 title: AI — MOC
 domain: [ai]
 created: 2026-06-27
-updated: 2026-06-28
+updated: 2026-07-05
 ---
 # AI — MOC
 
@@ -29,6 +29,7 @@ updated: 2026-06-28
 - 효율화: [[Transformer]] → [[Mixture of Experts]]
 - 추론 특화: [[Large Reasoning Model]] (DeepSeek R1, o1)
 - 차세대 프론티어: [[Frontier AI Models]] → [[Claude]] · [[Gemini]] · [[GPT-5]] · [[Fable]]
+- 오픈 가중치 및 하이브리드 추론: [[Qwen]]
 
 ### 트리 모델 및 표 형태 데이터 (Tabular AI)
 - 트리 기원: [[Decision Tree]] → [[Gradient Boosted Decision Trees]]
@@ -76,6 +77,8 @@ updated: 2026-06-28
 - 구조적 간소화: [[Causal Abstraction on Graphs]]
 - 차세대 AI 패러다임: [[Neuro-Symbolic Causal AI]]
 - 설명가능성 응용: [[Explainable AI using Causal KGs]] (↔ [[Explainable AI]]의 전통 기법들 [[SHAP]] / [[LIME]])
+- 물리 융합 가속: [[AI Co-Physics]] (물리학 기반 PINN 모델링) ➔ [[Adaptive Gradient Balancing]] (손실 가중치 동적 조율) ➔ [[Neural Tangent Kernel]] (무한 폭 신경망의 학습 수렴 이론)
+
 
 ### Agentic AI
 - 인지 기원: [[BDI Model]] → [[Agentic AI]] (Belief→메모리, Desire→목표, Intention→실행)
@@ -85,9 +88,12 @@ updated: 2026-06-28
 - 행동 층: [[Tool Use]]
 - 환경 모델링: [[World Model]]
 - 다중 에이전트: [[Agentic AI]] → [[Multi-Agent System]]
-- 안전: [[Human-in-the-Loop]]
+- 에이전트 특화 모델: [[Mixture of Experts]] + [[Horizon Scaling]] → [[Agents-A1]] (지평선 확장 MoE 에이전트)
+- 안전 & 거버넌스: [[Human-in-the-Loop]] → [[Agent Card]] (명세 및 안전 검증)
 - 인프라: [[Context Engineering]] · [[Model Context Protocol (MCP)]]
-- 도메인 응용: [[Agentic AI in Healthcare]]
+- 도메인 응용: [[Agentic AI in Healthcare]] · [[AI-Driven Materials Discovery]] (자율 과학 연구)
+- 실전 도구(Claude Code): [[Claude]] → [[Claude Code]] ([[Claude Agent SDK]] 기반) → [[Slash Command]]([[Claude Code Command Reference]] 참조표) · [[Agent Skill]] · [[CLAUDE.md]] · [[Subagent (Claude Code)]] (멀티 에이전트: [[Multi-Agent System]]) · [[Claude Pricing]] · [[Effort (Claude)]]
+- Claude Code 안전·세션 관리: [[Permission Mode (Claude Code)]] ↔ [[Hook (Claude Code)]] · [[Checkpoint (Claude Code)]] · [[Auto-Compact (Claude Code)]] · [[Plugin (Claude Code)]](배포)
 
 ### 설명가능성 (XAI)
 - [[Explainable AI]] → [[Model-Agnostic Explanation]] → [[Perturbation]] → [[Surrogate Model]] → [[LIME]]

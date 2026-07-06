@@ -13,7 +13,7 @@ Karpathy의 "LLM Wiki" 패턴(`llm_wiki_karpathy.md`)을 개인용으로 구체�
 - 뷰 레이어: Obsidian (그래프 뷰로 지식의 형태를 관찰).
 - 스타일: 나무위키처럼 **키워드(표제어) 페이지가 서로 링크로 이어지는** 형태.
 
-대상 도메인(초기): AI, 반도체, 자동화 시스템, 물리학, 예술, 헬스케어. 관심사에 따라 재조정 가능해야 한다.
+대상 도메인(초기): AI, 반도체, 자동화 시스템, 물리학, 투자, 예술. 관심사에 따라 재조정 가능해야 한다.
 
 ## 2. 확정된 설계 결정
 
@@ -84,7 +84,7 @@ my_wiki/
 type: concept
 title: 트랜스포머(Transformer)
 aliases: [Transformer, 트랜스포머]
-domain: [ai]                      # ai/semiconductor/automation/physics/art/healthcare (복수 가능)
+domain: [ai]                      # ai/semiconductor/automation/physics/investing/art (복수 가능)
 tags: [딥러닝, 아키텍처]
 created: 2026-06-26
 updated: 2026-06-26

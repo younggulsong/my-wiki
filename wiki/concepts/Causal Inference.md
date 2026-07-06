@@ -9,7 +9,7 @@ created: 2026-06-29
 updated: 2026-06-30
 builds_on: ["[[Structural Causal Model]]", "[[Potential Outcomes Framework]]", "[[Ladder of Causation]]"]
 relates_to: ["[[Causal Discovery]]", "[[Causal Effect Estimation]]", "[[Counterfactual Reasoning]]", "[[LLM for Causal Inference]]", "[[Confounder]]", "[[Collider]]", "[[Mediator]]"]
-sources: ["[[Causal Inference with Large Language Model — A Survey]]"]
+sources: ["[[(2025) Causal Inference with Large Language Model — A Survey]]"]
 ---
 # Causal Inference
 
@@ -29,4 +29,4 @@ sources: ["[[Causal Inference with Large Language Model — A Survey]]"]
 - [[Collider]]와 [[Mediator]]는 인과 경로 상에서 각각 공통의 결과물과 중간 매개체 역할을 하며, 이들을 조건부화할 때 발생하는 효과는 교란요인 통제와는 다른 특성을 지닌다.
 
 ## 출처
-- [[Causal Inference with Large Language Model — A Survey]]
+- [[(2025) Causal Inference with Large Language Model — A Survey]]

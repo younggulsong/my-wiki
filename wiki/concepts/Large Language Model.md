@@ -9,7 +9,7 @@ created: 2026-06-29
 updated: 2026-06-29
 builds_on: ["[[Transformer]]", "[[Attention]]", "[[Tokenization]]"]
 relates_to: ["[[Large AI Model]]", "[[Large Multimodal Model]]", "[[GPT]]", "[[BERT]]"]
-sources: ["[[From Large AI Models to Agentic AI]]"]
+sources: ["[[(2026) From Large AI Models to Agentic AI]]"]
 ---
 # Large Language Model
 
@@ -25,4 +25,4 @@ Large Language Model(LLM)은 현대 대형 AI 모델([[Large AI Model]])의 가�
 - [[GPT]] 및 [[BERT]]는 대표적인 초창기 및 현대 LLM 구현체다.
 
 ## 출처
-- [[From Large AI Models to Agentic AI]]
+- [[(2026) From Large AI Models to Agentic AI]]

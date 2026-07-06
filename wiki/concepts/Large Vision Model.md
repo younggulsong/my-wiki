@@ -9,7 +9,7 @@ created: 2026-06-29
 updated: 2026-06-29
 builds_on: ["[[Vision Transformer]]", "[[Self-Supervised Learning]]"]
 relates_to: ["[[Large AI Model]]", "[[Large Multimodal Model]]", "[[Diffusion Model]]"]
-sources: ["[[From Large AI Models to Agentic AI]]"]
+sources: ["[[(2026) From Large AI Models to Agentic AI]]"]
 ---
 # Large Vision Model
 
@@ -24,4 +24,4 @@ SAM(Segment Anything Model), DINO 등 대표적인 LVM은 비지도/자가지도
 - [[Large Multimodal Model]]은 LVM의 시각 인코더와 [[Large Language Model]]의 텍스트 처리 능력을 연결하여 통합된 입출력을 제공한다.
 
 ## 출처
-- [[From Large AI Models to Agentic AI]]
+- [[(2026) From Large AI Models to Agentic AI]]

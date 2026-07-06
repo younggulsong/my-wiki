@@ -9,7 +9,7 @@ created: 2026-06-28
 updated: 2026-06-28
 builds_on: ["[[Agentic AI]]"]
 relates_to: ["[[ReAct]]", "[[Multi-Agent System]]", "[[Agentic AI in Healthcare]]"]
-sources: ["[[Agentic AI Systems in the Age of Generative Models]]", "[[The Role of Agentic AI in Healthcare]]"]
+sources: ["[[(2026) Agentic AI Systems in the Age of Generative Models]]", "[[(2026) The Role of Agentic AI in Healthcare]]"]
 ---
 # Human-in-the-Loop
 
@@ -31,5 +31,5 @@ sources: ["[[Agentic AI Systems in the Age of Generative Models]]", "[[The Role 
 - [[Agentic AI in Healthcare]]에서 임상 안전성 확보의 핵심 요건으로 강조된다.
 
 ## 출처
-- [[Agentic AI Systems in the Age of Generative Models]]
-- [[The Role of Agentic AI in Healthcare]]
+- [[(2026) Agentic AI Systems in the Age of Generative Models]]
+- [[(2026) The Role of Agentic AI in Healthcare]]

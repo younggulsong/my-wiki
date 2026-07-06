@@ -9,7 +9,7 @@ created: 2026-06-30
 updated: 2026-06-30
 builds_on: ["[[Structural Causal Model]]"]
 relates_to: ["[[Faithfulness Condition]]", "[[Causal Inference]]"]
-sources: ["[[Causal Inference with Large Language Model — A Survey]]"]
+sources: ["[[(2025) Causal Inference with Large Language Model — A Survey]]"]
 ---
 # Causal Markov Condition
 
@@ -29,4 +29,4 @@ $$P(X_1, X_2, \dots, X_n) = \prod_{i=1}^n P(X_i \mid \text{pa}_i)$$
 - [[Causal Inference]]의 타당성을 입증하고 개입의 효과를 수학적으로 증명하기 위해 기저에 깔려 있는 가장 기초적인 확률론적 전제 조건이다.
 
 ## 출처
-- [[Causal Inference with Large Language Model — A Survey]]
+- [[(2025) Causal Inference with Large Language Model — A Survey]]

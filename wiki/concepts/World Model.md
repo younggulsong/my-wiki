@@ -9,7 +9,7 @@ created: 2026-06-28
 updated: 2026-06-28
 builds_on: ["[[Transformer]]", "[[Self-Supervised Learning]]", "[[RNN]]"]
 relates_to: ["[[Agentic AI]]", "[[Multi-Agent System]]", "[[Large Reasoning Model]]", "[[ReAct]]"]
-sources: ["[[From Large AI Models to Agentic AI]]"]
+sources: ["[[(2026) From Large AI Models to Agentic AI]]"]
 ---
 # World Model
 
@@ -50,4 +50,4 @@ World Model의 가장 큰 강점은 **"상상 속 학습(Learning in Imagination
 ## 출처
 - Ha & Schmidhuber (2018) "Recurrent World Models Facilitate Policy Evolution".
 - Hafner et al. (2023) "Mastering Diverse Domains through World Models" (DreamerV3).
-- [[From Large AI Models to Agentic AI]] (Jiang et al., 2026).
+- [[(2026) From Large AI Models to Agentic AI]] (Jiang et al., 2026).

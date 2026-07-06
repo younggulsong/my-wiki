@@ -34,4 +34,4 @@ $$(Y(1), Y(0)) \perp\!\!\!\perp T \mid e(X)$$
 - [[Causal Effect Estimation]]은 성향 점수 분석 기법을 실증적으로 차용하여 평균적 인과 관계를 실용적으로 산출해 낸다.
 
 ## 출처
-- [[Causal Inference with Large Language Model — A Survey]]
+- [[(2025) Causal Inference with Large Language Model — A Survey]]

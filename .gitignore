@@ -1,5 +1,5 @@
+.claude/settings.local.json
 .DS_Store
 .obsidian/
-.claude/
-.superpowers/
-*.base
+Knowledge Graph.md
+raw/

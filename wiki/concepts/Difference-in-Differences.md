@@ -34,4 +34,4 @@ $$Y_{it} = \beta_0 + \beta_1 \text{Treatment}_i + \beta_2 \text{Post}_t + \beta_
 - [[Regression Discontinuity Design]]은 이중차분법과 유사하게 자연적인 경계선을 이용해 통제 집단을 모방하지만, 시계열적 종단 정보가 아닌 특정 실행 변수의 불연속성을 타깃으로 삼는다는 점에서 방법론적 차이를 보인다.
 
 ## 출처
-- [[Causal Inference with Large Language Model — A Survey]]
+- [[(2025) Causal Inference with Large Language Model — A Survey]]

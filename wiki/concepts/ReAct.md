@@ -9,7 +9,7 @@ created: 2026-06-28
 updated: 2026-06-28
 builds_on: ["[[Chain of Thought]]", "[[In-Context Learning]]"]
 relates_to: ["[[Agentic AI]]", "[[Tool Use]]", "[[Human-in-the-Loop]]"]
-sources: ["[[Agentic AI Systems in the Age of Generative Models]]"]
+sources: ["[[(2026) Agentic AI Systems in the Age of Generative Models]]"]
 ---
 # ReAct
 
@@ -35,5 +35,5 @@ Action: ...
 - [[Human-in-the-Loop]]과 결합 시 Thought 단계에서 사람 검증을 삽입할 수 있다.
 
 ## 출처
-- [[Agentic AI Systems in the Age of Generative Models]]
+- [[(2026) Agentic AI Systems in the Age of Generative Models]]
 - Yao et al. (2022) "ReAct: Synergizing Reasoning and Acting in Language Models."

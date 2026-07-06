@@ -6,10 +6,10 @@ domain: [ai]
 tags: [에이전트, 자율시스템, LLM응용]
 origin: commissioned
 created: 2026-06-28
-updated: 2026-06-28
+updated: 2026-07-04
 builds_on: ["[[Transformer]]", "[[In-Context Learning]]", "[[Chain of Thought]]"]
-relates_to: ["[[Multi-Agent System]]", "[[World Model]]", "[[RAG]]", "[[ReAct]]", "[[Tool Use]]", "[[BDI Model]]", "[[Human-in-the-Loop]]"]
-sources: ["[[From Large AI Models to Agentic AI]]", "[[Agentic AI Systems in the Age of Generative Models]]", "[[The Role of Agentic AI in Healthcare]]"]
+relates_to: ["[[Multi-Agent System]]", "[[World Model]]", "[[RAG]]", "[[ReAct]]", "[[Tool Use]]", "[[BDI Model]]", "[[Human-in-the-Loop]]", "[[Agent Card]]", "[[Intent-Based Automation]]"]
+sources: ["[[(2026) From Large AI Models to Agentic AI]]", "[[(2026) Agentic AI Systems in the Age of Generative Models]]", "[[(2026) The Role of Agentic AI in Healthcare]]", "[[(2026) The 2025 AI Agent Index]]", "[[(2026) Agentic AI in Engineering and Manufacturing]]", "[[(2025) Agentic AI for Intent-Based Industrial Automation]]", "[[(2024) Levels of AGI]]", "[[(2026) The Shift to Agentic AI]]", "[[(2026) Exploring Agentic Visual Analytics]]"]
 ---
 # Agentic AI
 
@@ -38,7 +38,17 @@ LAM과 Agentic AI의 핵심 차이는 **실시간 적응성**이다. LAM은 학�
 
 ## AI agent vs. Agentic AI
 
-문헌에서 두 용어가 혼용되지만 구분이 있다. **AI agent**는 좁게 정의된 과제를 수행하는 단일 자율 실체다. **Agentic AI**는 더 높은 수준의 자율성·적응성·조율 능력을 가지며, 개별 에이전트들이 구성 요소로 작동하는 **상위 패러다임**이다. Agentic AI의 최소 기준: (1) 자율적 운영, (2) 목표 지향적 행동, (3) 행동 개시(도구 호출 등). 장기 메모리나 다중 에이전트 협력은 자율성의 **정도**를 높이지만 최소 기준은 아니다.
+문헌에서 두 용어가 혼용되지만 구분이 있다. **AI agent**는 좁게 정의된 과제를 수행하는 단일 자율 실체다. **Agentic AI**는 더 높은 수준의 자율성·적응성·조율 능력을 가지며, 개별 에이전트들이 구성 요소로 작동하는 **상위 패러다임**이다.
+
+| 비교 차원 | 전통적 AI Agent | 현대적 Agentic AI |
+| :--- | :--- | :--- |
+| **자율성 범위** | 인간이 정의한 엄격한 조건-규칙 하에 동작 | 최소한의 인간 개입으로 자율적인 동작 실행 |
+| **지시 수용** | 구체적인 명령 및 순차적 절차 지시 요함 | 구어체 수준의 상위 목표 및 의도([[Intent-Based Automation]]) 파싱 |
+| **과제 성격** | 단기적이고 명확히 정의된 태스크 위주 | 장기적이며 환경의 불확실성이 큰 동적 골 해결 |
+| **적응성** | 환경 변화 시 수동 프로그래밍 재조정 필요 | 환경 피드백과 오류 성찰(Self-Reflection)을 통한 자율 갱신 |
+| **도구 활용** | 고정되거나 정적인 제한적 툴 연동 | 도구를 스스로 선택하여 호출하거나 하위 에이전트에 위임 |
+
+Agentic AI의 최소 기준: (1) 자율적 운영, (2) 목표 지향적 행동, (3) 행동 개시(도구 호출 등). 장기 메모리나 다중 에이전트 협력은 자율성의 **정도**를 높이지만 최소 기준은 아니다.
 
 ## 3층 자율성 스택
 
@@ -49,6 +59,36 @@ LAM과 Agentic AI의 핵심 차이는 **실시간 적응성**이다. LAM은 학�
 **심의적 자율성(Deliberative Autonomy)**: 계획 알고리즘·의미 추론·역사 메모리를 이용해 맥락적 결정을 내린다. [[Chain of Thought]]·[[ReAct]] 같은 추론 패턴이 이 레이어에서 작동한다.
 
 **메타인지적 자율성(Meta-Cognitive Autonomy)**: 자신의 결정을 되돌아보고 전략을 바꾸거나 메모리를 재가중화하는 가장 높은 레이어. 이상 감지, 경로 재설계, 자기평가를 담당한다. [[Human-in-the-Loop]]는 이 레이어에서 윤리 한계나 이상 신호를 감지하면 사람에게 위임하는 방식으로 통합된다.
+
+## 성능 수준과 자율성의 진화 로드맵
+
+AI의 일반 지능 발달과 자율성의 배치는 성능(Performance, 깊이)과 일반성(Generality, 너비) 및 인간-AI 인터랙션 스타일에 따라 다차원적으로 진화한다 (DeepMind의 *Levels of AGI* 프레임워크 기준).
+
+### 5단계 성능 레벨
+1. **Emerging**: 미숙련 인간 수준 (예: ChatGPT, Llama 2 등 일반 모델의 기본 상태).
+2. **Competent**: 숙련된 성인의 50번째 백분위수 수준 (특정 코딩/작성 태스크 달성).
+3. **Expert**: 숙련된 성인의 90번째 백분위수 수준 (Grammarly, 이미지 생성 등).
+4. **Exceptional**: 숙련된 성인의 99번째 백분위수 수준 (Deep Blue, AlphaGo 등).
+5. **Superhuman (ASI)**: 100%의 인류를 능가하는 수준 (AlphaFold 등).
+
+### 6단계 자율성 레벨 (Autonomy Levels)
+* **Level 0 (No AI)**: 인간이 전적으로 수동 작업 수행.
+* **Level 1 (AI as a Tool)**: 인간이 전반을 제어하고 AI는 부차적 작업만 처리 (예: 검색, 맞춤법).
+* **Level 2 (AI as a Consultant)**: AI가 주체적으로 동작하지만 인간이 명시적으로 호출할 때만 구동 (예: 요약).
+* **Level 3 (AI as a Collaborator)**: 인간과 AI의 대등한 협력 및 공동 조율.
+* **Level 4 (AI as an Expert)**: AI가 인터랙션을 주도하고 인간은 피드백과 가이드만 제공.
+* **Level 5 (AI as an Agent)**: 완전 자율 작동 에이전트.
+
+실무 사용 실태 실증 분석(*The Shift to Agentic AI*)에 따르면, 현업 사용자들은 일회성 대화형 비서(Level 1~2)에서 스스로 도구를 선택하고 장기 계획을 실행하는 다단계 에이전틱 자율 워크플로우(Level 3~5)로 점진적 이행(Autonomy Shift)을 보이고 있다. 이는 다중 에이전트 동시 구동(Concurrency)과 반복 행동의 스킬화(Skills) 패턴으로 나타난다.
+
+## 실배치 인터페이스 분류 및 거버넌스 현황
+
+현실 세계에서 상용화 및 배포되는 Agentic AI 시스템은 크게 3가지 인터페이스 형태로 나타난다.
+1. **에이전트 기능 탑재 채팅 앱 (Chat Application with agentic tools)**: 기존 대화형 인터페이스에 강력한 도구 인벤토리를 부여한 형태 (예: Claude Code, ChatGPT Agent).
+2. **브라우저/OS 제어 에이전트 (Browser-based agents)**: 웹 브라우저나 디바이스를 직접 제어하며 백그라운드 태스크나 거래를 유발해 더 높은 오동작 위험을 수반하는 형태 (예: ChatGPT Atlas, Perplexity Comet).
+3. **엔터프라이즈 워크플로우 빌더 (Enterprise workflow agents)**: 기존 비즈니스 워크플로우 노드 내에 자율적인 액션을 엮는 기업용 관리 형태 (예: Copilot Studio, ServiceNow Agent).
+
+2026년 기준 실배치된 에이전트들의 80% 이상이 단 3개의 파운데이션 모델 패밀리(GPT, Claude, Gemini)에 기술적으로 의존하고 있어 구조적 집중화 리스크가 존재한다. 또한, 자율 행동 제어를 위한 안전성 평가나 격리 샌드박싱 정보가 전무한 경우가 많아 투명성과 책무성 강화를 위한 [[Agent Card]] 표준화 등 체계적인 거버넌스 보완이 진행되고 있다.
 
 ## 관계
 - [[Transformer]]·[[In-Context Learning]]·[[Chain of Thought]] 위에 구축된 상위 패러다임이다.
@@ -61,6 +101,12 @@ LAM과 Agentic AI의 핵심 차이는 **실시간 적응성**이다. LAM은 학�
 - [[Human-in-the-Loop]]는 메타인지 레이어에서 자율성을 안전하게 제한한다.
 
 ## 출처
-- [[From Large AI Models to Agentic AI]]
-- [[Agentic AI Systems in the Age of Generative Models]]
-- [[The Role of Agentic AI in Healthcare]]
+- [[(2026) From Large AI Models to Agentic AI]]
+- [[(2026) Agentic AI Systems in the Age of Generative Models]]
+- [[(2026) The Role of Agentic AI in Healthcare]]
+- [[(2026) The 2025 AI Agent Index]]
+- [[(2026) Agentic AI in Engineering and Manufacturing]]
+- [[(2025) Agentic AI for Intent-Based Industrial Automation]]
+- [[(2024) Levels of AGI]]
+- [[(2026) The Shift to Agentic AI]]
+- [[(2026) Exploring Agentic Visual Analytics]]

@@ -9,7 +9,7 @@ created: 2026-06-30
 updated: 2026-06-30
 builds_on: ["[[Causal Inference]]"]
 relates_to: ["[[Structural Causal Model]]", "[[Confounder]]", "[[Ladder of Causation]]"]
-sources: ["[[Causal Inference with Large Language Model — A Survey]]"]
+sources: ["[[(2025) Causal Inference with Large Language Model — A Survey]]"]
 ---
 # Potential Outcomes Framework
 
@@ -30,4 +30,4 @@ $$\tau_i = Y_i(1) - Y_i(0)$$
 - [[Ladder of Causation]]의 관점에서 볼 때, 잠재 결과 프레임워크는 개입(Rung 2)에 의한 처치 효과 추정에 확고한 기초를 제공하며 개별 ITE와 같은 반사실적 정의(Rung 3)의 개념을 바탕으로 사다리를 넘나든다.
 
 ## 출처
-- [[Causal Inference with Large Language Model — A Survey]]
+- [[(2025) Causal Inference with Large Language Model — A Survey]]

@@ -9,7 +9,7 @@ created: 2026-06-27
 updated: 2026-06-28
 builds_on: ["[[Embedding]]"]
 relates_to: ["[[GPT]]", "[[Hallucination]]", "[[Fine-tuning]]", "[[BERT]]", "[[Agentic AI]]", "[[Graph RAG]]"]
-sources: ["[[From Large AI Models to Agentic AI]]"]
+sources: ["[[(2026) From Large AI Models to Agentic AI]]"]
 ---
 # RAG
 
@@ -71,4 +71,4 @@ $$\text{score}(q, d_i) = \frac{E(q) \cdot E(d_i)}{\|E(q)\| \cdot \|E(d_i)\|}$$
 ## 출처
 - Lewis et al. (2020) "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks" — Facebook AI Research.
 - Gao et al. (2023) "Retrieval-Augmented Generation for Large Language Models: A Survey".
-- [[From Large AI Models to Agentic AI]] — Graph RAG 및 KG 기반 외부 학습 정리.
+- [[(2026) From Large AI Models to Agentic AI]] — Graph RAG 및 KG 기반 외부 학습 정리.

@@ -3,15 +3,14 @@ type: moc
 title: Automation — MOC
 domain: [automation]
 created: 2026-06-27
-updated: 2026-06-27
+updated: 2026-07-04
 ---
 # Automation — MOC
 
 이 분야의 지도. 핵심 개념을 읽는 순서로 엮고, 아래 Dataview가 전체를 자동 목록화한다. (규칙: `WIKI_GUIDE.md` §6)
 
 ## 읽는 길 (핵심 줄기)
-<!-- 개념이 쌓이면 읽는 순서·위계를 손으로 엮는다. 예:
-- 제어: [[Feedback Loop]] → [[제어 시스템]] → [[PID Control]] -->
+- 산업 제어 패러다임의 진화: [[Agentic AI]] ➔ [[Intent-Based Automation]] (의도 기반 자동화 제어)
 
 ## 전체 개념 (자동)
 ```dataview

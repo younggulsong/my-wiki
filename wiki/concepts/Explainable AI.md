@@ -8,7 +8,7 @@ origin: commissioned
 created: 2026-06-27
 updated: 2026-06-28
 relates_to: ["[[SHAP]]", "[[Shapley Value]]", "[[LIME]]", "[[Model-Agnostic Explanation]]", "[[Surrogate Model]]"]
-sources: ["[[SHAP-based Explanations are Sensitive to Feature Representation]]"]
+sources: ["[[(2025) SHAP-based Explanations are Sensitive to Feature Representation]]"]
 ---
 # Explainable AI
 
@@ -29,4 +29,4 @@ sources: ["[[SHAP-based Explanations are Sensitive to Feature Representation]]"]
 - 공정성(fairness) 감사와 자주 결합되지만, 설명의 견고성 자체가 별도 과제다.
 
 ## 출처
-- [[SHAP-based Explanations are Sensitive to Feature Representation]]
+- [[(2025) SHAP-based Explanations are Sensitive to Feature Representation]]

@@ -9,7 +9,7 @@ created: 2026-06-30
 updated: 2026-06-30
 builds_on: []
 relates_to: ["[[Causal Inference]]", "[[Potential Outcomes Framework]]", "[[Structural Causal Model]]", "[[Collider]]", "[[Mediator]]", "[[Confounder vs Collider]]"]
-sources: ["[[Causal Inference with Large Language Model — A Survey]]"]
+sources: ["[[(2025) Causal Inference with Large Language Model — A Survey]]"]
 ---
 # Confounder
 
@@ -30,4 +30,4 @@ $$X \leftarrow C \rightarrow Y$$
 - [[Mediator]]가 원인과 결과의 중간 단계($X \rightarrow M \rightarrow Y$)에 위치하는 반면, 교란요인은 원인보다 시점 및 논리상 앞서 존재하며 두 변수의 원인으로 작용한다.
 
 ## 출처
-- [[Causal Inference with Large Language Model — A Survey]]
+- [[(2025) Causal Inference with Large Language Model — A Survey]]

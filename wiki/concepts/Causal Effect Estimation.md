@@ -9,7 +9,7 @@ created: 2026-06-29
 updated: 2026-06-30
 builds_on: ["[[Structural Causal Model]]", "[[Ladder of Causation]]"]
 relates_to: ["[[Causal Inference]]", "[[LLM for Causal Inference]]", "[[Counterfactual Reasoning]]", "[[Average Treatment Effect]]", "[[Conditional Average Treatment Effect]]", "[[Backdoor Criterion]]", "[[Frontdoor Criterion]]", "[[Do-Calculus]]", "[[Propensity Score]]", "[[Inverse Probability Weighting]]", "[[Instrumental Variable]]", "[[Difference-in-Differences]]", "[[Regression Discontinuity Design]]"]
-sources: ["[[Causal Inference with Large Language Model — A Survey]]"]
+sources: ["[[(2025) Causal Inference with Large Language Model — A Survey]]"]
 ---
 # Causal Effect Estimation
 
@@ -29,4 +29,4 @@ sources: ["[[Causal Inference with Large Language Model — A Survey]]"]
 - [[Instrumental Variable]], [[Difference-in-Differences]], [[Regression Discontinuity Design]]은 자연 실험적 상황이나 특수한 데이터 구조를 활용하여 관찰 불가능한 교란 변수의 존재 하에서도 인과 효과를 추정하게 돕는다.
 
 ## 출처
-- [[Causal Inference with Large Language Model — A Survey]]
+- [[(2025) Causal Inference with Large Language Model — A Survey]]

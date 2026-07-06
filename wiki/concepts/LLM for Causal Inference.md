@@ -9,7 +9,7 @@ created: 2026-06-30
 updated: 2026-06-30
 builds_on: ["[[Causal Inference]]", "[[In-Context Learning]]", "[[Chain of Thought]]"]
 relates_to: ["[[Causal Discovery]]", "[[Causal Effect Estimation]]", "[[Counterfactual Reasoning]]", "[[Hallucination]]", "[[RAG]]", "[[Fine-tuning]]", "[[Causal Knowledge Graph]]", "[[Neuro-Symbolic Causal AI]]"]
-sources: ["[[Causal Inference with Large Language Model — A Survey]]"]
+sources: ["[[(2025) Causal Inference with Large Language Model — A Survey]]"]
 ---
 # LLM for Causal Inference
 
@@ -31,4 +31,4 @@ LLM for Causal Inference는 기계학습 분야에서 가장 뜨거운 쟁점 �
 
 ## 출처
 - Kiciman, E. et al. (2023). "Causal reasoning and large language models: Opening a new frontier for causality". arXiv preprint.
-- [[Causal Inference with Large Language Model — A Survey]]
+- [[(2025) Causal Inference with Large Language Model — A Survey]]

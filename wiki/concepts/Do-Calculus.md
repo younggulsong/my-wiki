@@ -39,4 +39,4 @@ Do-Calculus의 역사적 중요성은 이것이 지닌 '완전성(Completeness)'
 - [[Backdoor Criterion]]과 [[Frontdoor Criterion]]은 Do-Calculus의 3대 규칙들을 체계적으로 연결하여 자주 쓰이는 범용적인 인과 공식으로 사전 정의해 둔 대표적인 특수 정리들이다.
 
 ## 출처
-- [[Causal Inference with Large Language Model — A Survey]]
+- [[(2025) Causal Inference with Large Language Model — A Survey]]

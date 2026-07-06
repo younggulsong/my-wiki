@@ -9,7 +9,7 @@ created: 2026-06-29
 updated: 2026-06-30
 builds_on: ["[[Structural Causal Model]]"]
 relates_to: ["[[Causal Inference]]", "[[LLM for Causal Inference]]", "[[Knowledge Graph]]", "[[Ladder of Causation]]", "[[Constraint-based Causal Discovery]]", "[[Score-based Causal Discovery]]", "[[Functional Causal Model]]"]
-sources: ["[[Causal Inference with Large Language Model — A Survey]]"]
+sources: ["[[(2025) Causal Inference with Large Language Model — A Survey]]"]
 ---
 # Causal Discovery
 
@@ -30,4 +30,4 @@ sources: ["[[Causal Inference with Large Language Model — A Survey]]"]
 - [[Knowledge Graph]]와 달리, Causal Discovery는 방향성 있는 인과 화살표를 찾으며 상관이 아닌 개입 관계를 다룬다.
 
 ## 출처
-- [[Causal Inference with Large Language Model — A Survey]]
+- [[(2025) Causal Inference with Large Language Model — A Survey]]

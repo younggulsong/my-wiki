@@ -36,4 +36,4 @@ RDD 추정이 정당성을 지니기 위해서는 '잠재적 결과의 연속성
 - [[Difference-in-Differences]]와 함께 RDD는 임의성이 가미된 자연 실험(Natural Experiment) 조건을 적극적으로 포착하여 인과 효과를 추정하는 대표적 동반 방법론이다.
 
 ## 출처
-- [[Causal Inference with Large Language Model — A Survey]]
+- [[(2025) Causal Inference with Large Language Model — A Survey]]

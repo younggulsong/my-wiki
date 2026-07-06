@@ -33,6 +33,8 @@
 - [[Gemini]] — Native 멀티모달성 및 초대형 컨텍스트 윈도우를 지원하는 Google의 프론티어 AI 모델 계열
 - [[GPT-5]] — 옴니 멀티모달리티와 강화학습 기반 심층 추론을 결합한 OpenAI의 플래그십 프론티어 모델
 - [[Fable]] — 에이전트 기반 스토리텔링 및 가상 시뮬레이션 특화 AI 엔진 및 시스템 계열
+- [[Qwen]] — 알리바바 클라우드가 개발하고 지속적으로 업데이트하는 대형 언어 및 멀티모달 모델 패밀리
+
 
 ### 학습 패러다임
 - [[Self-Supervised Learning]] — 레이블 없는 데이터를 감독 신호로 삼아 표현을 학습하는 패러다임
@@ -98,6 +100,9 @@
 
 ### Agentic AI
 - [[Agentic AI]] — LAM이 자율 계획·실행·자기최적화하는 능동적 패러다임 (3층 자율성 스택)
+- [[Agents-A1]] — Horizon Scaling 패러다임 기반의 35B Mixture-of-Experts 에이전트 모델
+- [[Horizon Scaling]] — 파라미터 크기보다 장기 행동 궤적 학습량을 늘리는 에이전트 전용 스케일링 패러다임
+- [[Agent Card]] — AI 에이전트의 스펙, 자율성 한계, 가드레일을 정리하는 표준 문서 규격
 - [[BDI Model]] — Belief-Desire-Intention, 에이전트 인지 아키텍처의 고전 기반 (1990s)
 - [[ReAct]] — 추론(Thought)과 도구 실행(Action)을 교차 반복하는 에이전트 패턴
 - [[Tool Use]] — LLM이 검색·계산·API 호출 같은 외부 도구를 선택적으로 실행해 행동을 확장하는 능력
@@ -106,6 +111,24 @@
 - [[Human-in-the-Loop]] — AI 루프에 사람의 검증·개입을 통합하는 안전 패턴 (HITL)
 - [[Context Engineering]] — 에이전트 의사결정 향상을 위해 컨텍스트를 동적으로 구성하는 기법
 - [[Model Context Protocol (MCP)]] — 에이전트 간 정보 교환·협조를 표준화하는 프로토콜
+- [[AI-Driven Materials Discovery]] — AI 역설계와 로보틱스 자율 실험을 결합하여 신소재 개발 주기를 가속하는 패러다임
+
+
+### Claude Code (에이전트 도구)
+- [[Claude Code]] — Anthropic의 터미널 기반 자율 코딩 에이전트, Claude 모델을 두르는 CLI 하네스
+- [[Slash Command]] — `/`로 시작해 미리 정의된 동작을 즉시 실행시키는 대화형 인터페이스 패턴
+- [[Claude Code Command Reference]] — Claude Code 내장 명령어 중 자주 쓰는 것들을 범주별로 정리한 참조표
+- [[Agent Skill]] — 절차·지식·자원을 폴더 단위로 패키징해 필요할 때만 컨텍스트에 불러오는 확장 단위
+- [[CLAUDE.md]] — Claude Code가 세션마다 자동으로 읽어 들이는 프로젝트 영속 지시문 파일
+- [[Subagent (Claude Code)]] — 독립된 컨텍스트를 가진 별도 Claude 세션을 위임·병렬 실행하는 기능
+- [[Claude Pricing]] — Claude.ai·Claude Code의 사용량·모델 접근권을 나누는 구독 등급 체계
+- [[Effort (Claude)]] — 응답의 사고·행동 깊이를 low~max로 조절하는 파라미터
+- [[Hook (Claude Code)]] — 생애주기 이벤트마다 셸 명령을 실행시켜 승인·차단·컨텍스트 주입을 강제하는 자동화
+- [[Permission Mode (Claude Code)]] — 도구 호출 전 사용자 승인 여부를 모드·규칙 두 층으로 결정하는 게이트
+- [[Plugin (Claude Code)]] — 스킬·서브에이전트·훅·MCP를 하나의 배포 단위로 묶는 패키징 형식
+- [[Claude Agent SDK]] — Claude Code와 같은 에이전트 엔진을 라이브러리로 제공하는 개발자 SDK
+- [[Checkpoint (Claude Code)]] — 프롬프트마다 자동 생성돼 `/rewind`로 코드·대화를 되돌리는 스냅숏
+- [[Auto-Compact (Claude Code)]] — 컨텍스트 한계 도달 시 대화를 요약하되 CLAUDE.md는 재주입하는 압축 메커니즘
 
 ### 지식 그래프 & 그래프 AI
 - [[RAG]] — 외부 문서를 검색해 프롬프트에 주입하는 지식 보완 아키텍처 패턴 (Graph RAG 포함)
@@ -149,6 +172,8 @@
 - [[GPU Memory Hierarchy]] — GPU 메모리를 HBM, SRAM, register 같은 속도·용량 계층으로 보는 성능 모델
 - [[Tiling]] — 큰 텐서를 작은 블록으로 나누어 온칩 메모리 재사용을 높이는 최적화 기법
 - [[Online Softmax]] — 블록을 순차적으로 보면서도 안정적인 전역 Softmax 정규화를 유지하는 방법
+- [[Adaptive Gradient Balancing]] — 다중 목적 손실 함수의 그래디언트 불균형을 실시간 조율하는 최적화 기법
+- [[Neural Tangent Kernel]] — 무한 폭 신경망의 학습 거동을 선형 ODE 및 커널 회귀로 분석하는 프레임워크
 
 ### 신뢰성 & 정렬
 - [[Hallucination]] — LLM이 사실과 다른 내용을 자신감 있게 생성하는 현상
@@ -213,6 +238,8 @@
 - [[Hybrid Bonding]] — 범프 없이 유전체와 구리 패드를 분자 수준에서 직접 접합해 1µm 미만 파인 피치를 구현하는 3D 본딩 기술
 - [[UCIe]] — 서로 다른 파운드리 공정과 제조사에서 만든 칩렛들을 패키지 내부에서 플러그 앤 플레이로 상호 연결하는 개방형 업계 표준
 - [[Glass Substrate]] — 유기 수지 기판의 변형과 열 한계를 극복하고 실리콘 인터포저급의 극미세 라우팅과 평탄도를 제공하는 차세대 유리 기판
+- [[AI Co-Physics]] — 물리 법칙(PINN)을 AI 모델과 결합하여 반도체 다중 물리 시뮬레이션을 실시간 가속화하는 융합 프레임워크
+
 
 ## 개념 — Art
 
@@ -222,6 +249,8 @@
 - [[Beauty]] — 감각적 형식의 조화에서 오는 미적 쾌감의 대상 또는 성질
 - [[Sublime]] — 형식을 초과하는 거대함이나 압도적 힘 앞에서 생기는 미적 경험
 - [[Taste]] — "이것은 아름답다"는 판단의 논리적 구조를 분석하는 칸트 미학의 핵심 문제
+- [[Aura]] — 발터 벤야민이 제안한 예술 작품 고유의 일회성과 물리적 현존성이 뿜어내는 고유한 분위기
+- [[Simulacre]] — 장 보드리야르가 제안한 원본이 존재하지 않거나 소멸했음에도 독자적 실재를 획득한 기호적 가상
 
 ### 사조 (Movements)
 - [[Romanticism]] — 이성보다 감성·자연·숭고를 중심에 둔 19세기 초 예술 운동
@@ -279,9 +308,54 @@
 - [[어디서 무엇이 되어 다시 만나랴]] — 김환기가 점의 반복으로 우주적 서정을 구현한 점화 대표작 (1970)
 - [[Infinity Mirror Rooms]] — 야요이 쿠사마가 거울과 조명으로 무한 반복 공간을 구현한 설치 연작 (1965~)
 
+## 개념 — Automation
+- [[Intent-Based Automation]] — 사용자가 절차를 정의하지 않고 자연어로 상위 목표만 전달하면 자율적으로 도구를 제어하는 패러다임
+
+## 개념 — Dataset
+- [[Common Crawl]] — 전 세계 인터넷 상의 수십억 개 웹 페이지를 정기적으로 크롤링하여 제공하는 페타바이트급 초대형 원시 웹 데이터셋
+- [[The Pile]] — EleutherAI가 22개의 상이한 고품질 도메인 텍스트를 병합하여 구축한 825GB 규모의 대형 언어 모델 사전학습용 오픈소스 다양성 데이터셋
+- [[C4]] — Google이 T5 모델 학습을 위해 Common Crawl의 원시 데이터를 정교한 휴리스틱 알고리즘으로 청소하여 구축한 750GB 규모의 고품질 영어 웹 텍스트 데이터셋
+- [[Stanford Alpaca]] — 스탠포드 대학교 연구진이 text-davinci-003 API를 활용해 Self-Instruct 방식으로 자동 생성한 52,000개의 지시어-응답 페어 정렬용 데이터셋
+- [[UltraFeedback]] — 다양한 LLM의 생성 답변 후보에 대해 GPT-4가 다차원 평점 및 피드백을 부여해 구축한 64,000개 규모의 정렬 및 선호도 학습용 데이터셋
+- [[MS MARCO]] — Microsoft가 Bing 검색 엔진의 익명 검색 쿼리와 검색 결과 웹 단락을 활용해 구축한 RAG 및 정보검색 훈련/평가용 대규모 벤치마크 데이터셋
+- [[Seal-0]] — 검색 증강 대형 언어 모델(SALM) 및 AI 에이전트의 정보 판별 능력을 극단적으로 평가하기 위해 설계된 고난도 벤치마크 데이터셋
+- [[The Stack]] — Hugging Face와 ServiceNow가 허용되는 오픈소스 라이선스를 준수하며 구축한 6TB 규모의 대규모 프로그래밍 소스코드 사전학습 데이터셋
+- [[HumanEval]] — OpenAI가 코딩 전문 LLM의 파이썬 코드 작성 역량을 평가하기 위해 직접 손으로 수작업해 배포한 164개의 독창적인 코딩 테스트 문제 벤치마크 데이터셋
+- [[GSM8K]] — OpenAI가 대형 언어 모델의 단계별 수학적 논리 추론 성능을 측정하기 위해 직접 작성하여 릴리즈한 8,500개의 초등학교 수준 서술형 수학 문제 데이터셋
+- [[MATH]] — UC 버클리 연구진이 대형 언어 모델의 학술적 한계 수학 추론 성능을 검증하기 위해 고등학교 수학 경시 대회 난이도로 구축한 12,500개의 LaTeX 기반 수학 문제 데이터셋
+- [[SWE-bench]] — 실제 오픈소스 GitHub 리포지토리의 이슈와 풀 리퀘스트를 수집해 자율 소프트웨어 엔지니어링 에이전트의 복잡한 다중 파일 버그 해결 능력을 검증하는 벤치마크 데이터셋
+- [[ImageNet]] — 프린스턴 대학교 페이페이 리 교수팀이 WordNet 명사 계층 구조에 맞추어 수집하고 라벨링한 1,400만 장 이상의 세계 최대 컴퓨터 비전 사전학습용 이미지 데이터베이스
+- [[MS-COCO]] — Microsoft가 주도하여 일상적인 복잡한 다중 객체 환경 내 사물들의 위치 감지, 정밀 분할, 그리고 자연어 설명 캡션 훈련을 위해 구축한 비전 및 멀티모달 데이터셋
+- [[LAION-5B]] — 비영리 단체 LAION이 오픈 프로젝트로 웹에서 수집한 58억 5천만 개의 이미지-텍스트 페어 멀티모달 사전학습용 오픈소스 데이터셋
+- [[MNIST & CIFAR-10]] — 딥러닝과 합성곱 신경망 연구 초기 단계에서 모델의 분류 동작 원리와 벤치마킹 성능을 평가하기 위해 널리 쓰인 기틀적 기초 데이터셋 그룹
+- [[Objaverse]] — 앨런 인공지능 연구소가 3D 생성형 AI 모델 훈련을 위해 수집하여 개방한 80만 개 이상의 고품질 3D 메쉬 및 그래픽 에셋 오브젝트 데이터셋
+- [[KITTI]] — 자율주행 차량에 스테레오 카메라, 3D LiDAR, GPS/IMU 센서를 탑재하고 도로에서 수집한 자율주행 인지 알고리즘 표준 벤치마크 데이터셋
+- [[LibriSpeech]] — LibriVox 프로젝트의 퍼블릭 도메인 오디오북 음원에서 추출하여 구축한 1,000시간 분량의 고품질 영어 음성 및 동기화된 텍스트 코퍼스 데이터셋
+- [[LJ Speech]] — 단일 여성 화자가 영어 논픽션 도서를 낭독한 약 24시간 분량의 고품질 오디오 클립 및 정렬 텍스트로 구성된 음성 합성 표준 데이터셋
+- [[AudioSet]] — Google이 YouTube 동영상에서 추출한 200만 개 이상의 10초 오디오 클립과 632개 위계적 클래스로 구성된 대규모 오디오 이벤트 감지 데이터셋
+- [[VoxCeleb]] — 옥스퍼드 대학교 VGG 연구팀이 YouTube 인터뷰에서 추출한 2,000명 이상의 유명인 목소리 세그먼트 및 얼굴 비디오 화자 인식 데이터셋
+- [[WebArena]] — 자율 웹 오퍼레이팅 에이전트의 실생활 웹 환경 제어 성능을 정밀 평가하기 위해 가상 샌드박스로 구축한 인터랙티브 웹 조작 벤치마크 데이터셋
+- [[Open X-Embodiment]] — Google DeepMind와 글로벌 기관들이 협력해 22개 이상의 이종 로봇 플랫폼에서 수집한 100만 개 이상의 로봇 행동 에피소드 통합 데이터셋
+- [[MovieLens]] — 미네소타 대학교 연구 그룹이 기계학습 추천 알고리즘 학습 및 검증을 위해 배포한 영화 평점 및 사용자 행동 이력 데이터셋
+- [[RT-1 / RT-2]] — Google DeepMind가 주방 및 사무실 환경에서 로봇의 다단계 물체 조작과 시각-언어-행동 자율 통합 제어를 학습시키기 위해 수집한 로봇 궤적 데이터셋
+- [[MIMIC-IV]] — MIT와 BIDMC가 공동 구축한, 실제 중환자실 입원 환자 수십만 명의 전자의무기록을 비식별화하여 연구용 개방한 골드 표준 의료 데이터셋
+- [[C-MAPSS]] — NASA가 터보팬 제트엔진의 작동 조건 및 센서 열화 상태를 모사하여 생성한 기계 장비의 잔여 수명 예측 및 예방 정비 알고리즘 평가용 데이터셋
+- [[PDB (Protein Data Bank)]] — 전 세계 연구진이 실험으로 직접 규명한 20만 개 이상의 단백질 및 핵산 3D 입체 분자 구조 데이터베이스
+- [[PubMed]] — 미국 국립의학도서관에서 제공하는 의학, 생명과학, 보건 의료 분야의 수천만 건의 저널 논문 초록 및 메타데이터 데이터베이스
+
 ## 소스
-- [[Causal Inference with Large Language Model — A Survey]] — Jing Ma, NAACL 2025, LLM×인과 추론 서베이
-- [[SHAP-based Explanations are Sensitive to Feature Representation]] — Hwang+ FAccT 2025, 전처리로 SHAP 설명 조작
-- [[From Large AI Models to Agentic AI]] — Jiang+ IEEE JSAC 2026, LAM→Agentic AI 튜토리얼
-- [[Agentic AI Systems in the Age of Generative Models]] — Alva & Pandey AI Review 2026, 모듈형 Agentic AI 프레임워크
-- [[The Role of Agentic AI in Healthcare]] — Collaco+ npj Digital Medicine 2026, 헬스케어 Agentic AI 스코핑 리뷰
+- [[(2025) Causal Inference with Large Language Model — A Survey]] — Jing Ma, NAACL 2025, LLM×인과 추론 서베이
+- [[trend_sensor — auto_trader]] — KRX·Upbit 퀀트 백테스트·실전 운용 시스템 코드 분석
+- [[(2025) SHAP-based Explanations are Sensitive to Feature Representation]] — Hwang+ FAccT 2025, 전처리로 SHAP 설명 조작
+- [[(2026) From Large AI Models to Agentic AI]] — Jiang+ IEEE JSAC 2026, LAM→Agentic AI 튜토리얼
+- [[(2026) Agentic AI Systems in the Age of Generative Models]] — Alva & Pandey AI Review 2026, 모듈형 Agentic AI 프레임워크
+- [[(2026) The Role of Agentic AI in Healthcare]] — Collaco+ npj Digital Medicine 2026, 헬스케어 Agentic AI 스코핑 리뷰
+- [[(2026) The 2025 AI Agent Index]] — Staufer+ FAccT 2026, 실배치 AI 에이전트 30종 정량 분석 및 인덱스
+- [[(2026) Agentic AI in Engineering and Manufacturing]] — Edwards+ 2026, 제조/엔지니어링 AI 도입 실태 및 한계 실증 분석
+- [[(2025) Agentic AI for Intent-Based Industrial Automation]] — Romero+ 2025, LLM 에이전트와 의도 기반 제어 융합 프레임워크
+- [[(2024) Levels of AGI]] — Morris+ DeepMind 2024, AGI 성능 5단계 및 자율성 6단계 수준 정의
+- [[(2026) The Shift to Agentic AI]] — Johnston+ OpenAI 2026, Codex 사용 로그 기반 에이전틱 전환 정량 실증
+- [[(2026) Exploring Agentic Visual Analytics]] — Luo+ TVCG 2026, 데이터 분석 에이전트 55종 벤치마크 및 4대 역할 정의
+- [[(2026) Agents-A1]] — InternScience 2026, Horizon Scaling 패러다임 MoE 에이전트 제안
+- [[(2023) An autonomous laboratory for the acceleration of materials discovery]] — Merchant+ LBNL/DeepMind 2023, A-Lab 자율 합성 로봇 실험실 검증
+- [[(2026) WarpagePINN for thermal-mechanical coupling in advanced packaging]] — Chen+ 2026, PINN 반도체 패키징 변형 실시간 시뮬레이션 가속

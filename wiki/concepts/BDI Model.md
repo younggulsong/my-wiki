@@ -9,7 +9,7 @@ created: 2026-06-28
 updated: 2026-06-28
 builds_on: []
 relates_to: ["[[Agentic AI]]", "[[World Model]]", "[[ReAct]]"]
-sources: ["[[Agentic AI Systems in the Age of Generative Models]]", "[[The Role of Agentic AI in Healthcare]]"]
+sources: ["[[(2026) Agentic AI Systems in the Age of Generative Models]]", "[[(2026) The Role of Agentic AI in Healthcare]]"]
 ---
 # BDI Model
 
@@ -31,7 +31,7 @@ BDI 아키텍처는 1990년대 멀티에이전트 시뮬레이션과 로보틱�
 - [[ReAct]]의 Thought-Action 루프는 BDI의 Intention 형성과 실행 사이클에 대응한다.
 
 ## 출처
-- [[Agentic AI Systems in the Age of Generative Models]]
-- [[The Role of Agentic AI in Healthcare]]
+- [[(2026) Agentic AI Systems in the Age of Generative Models]]
+- [[(2026) The Role of Agentic AI in Healthcare]]
 - Bratman (1987) "Intention, Plans, and Practical Reason" — BDI 철학적 기원.
 - Rao & Georgeff (1991) "Modeling rational agents within a BDI-architecture" — 컴퓨터 과학 구현.

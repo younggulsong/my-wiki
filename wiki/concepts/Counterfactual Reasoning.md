@@ -9,7 +9,7 @@ created: 2026-06-29
 updated: 2026-06-29
 builds_on: ["[[Ladder of Causation]]", "[[Structural Causal Model]]"]
 relates_to: ["[[Causal Inference]]", "[[Causal Effect Estimation]]", "[[LLM for Causal Inference]]"]
-sources: ["[[Causal Inference with Large Language Model — A Survey]]"]
+sources: ["[[(2025) Causal Inference with Large Language Model — A Survey]]"]
 ---
 # Counterfactual Reasoning
 
@@ -27,4 +27,4 @@ LLM의 반사실 추론 능력은 CRASS, E-CARE 같은 벤치마크로 평가된
 - [[LLM for Causal Inference]]에서 이 과제는 가장 어렵고, 프롬프팅 전략만으로 해결되지 않는다.
 
 ## 출처
-- [[Causal Inference with Large Language Model — A Survey]]
+- [[(2025) Causal Inference with Large Language Model — A Survey]]

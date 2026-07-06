@@ -10,7 +10,7 @@ updated: 2026-06-28
 builds_on: ["[[Shapley Value]]", "[[Cooperative Game Theory]]"]
 relates_to: ["[[Explainable AI]]", "[[Bucketization]]", "[[Data Engineering Attack]]", "[[LIME]]", "[[Cooperative Game Theory]]", "[[Vulnerabilities of SHAP]]"]
 contradicts: []
-sources: ["[[SHAP-based Explanations are Sensitive to Feature Representation]]"]
+sources: ["[[(2025) SHAP-based Explanations are Sensitive to Feature Representation]]"]
 ---
 # SHAP
 
@@ -58,6 +58,6 @@ SHAP는 **학습된 모델과 전처리된 데이터 위에서 사후(post-hoc)�
 - 국소적 영역에서 무작위 변조를 거쳐 선형 근사를 구하는 [[LIME]]과 달리, SHAP은 협력 게임 이론의 공정 배분 공식을 기반으로 더 견고한 수학적 일관성을 제공한다.
 
 ## 출처
-- [[SHAP-based Explanations are Sensitive to Feature Representation]]
+- [[(2025) SHAP-based Explanations are Sensitive to Feature Representation]]
 - Lundberg & Lee (2017) "A Unified Approach to Interpreting Model Predictions" — SHAP 원 논문.
 - Lundberg et al. (2020) "From Local Explanations to Global Understanding with Explainable AI for Trees" — TreeSHAP.

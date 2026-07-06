@@ -9,7 +9,7 @@
 type: concept
 title: Title                      # 분야 표준 용어. 영어가 표준이면 영어
 aliases: [한국어 대응어, 약어, 변형]
-domain: [ai]                      # ai|semiconductor|automation|physics|art|healthcare (복수 가능)
+domain: [ai]                      # ai|semiconductor|automation|physics|investing|art (복수 가능)
 tags: [태그1, 태그2]
 created: YYYY-MM-DD
 updated: YYYY-MM-DD

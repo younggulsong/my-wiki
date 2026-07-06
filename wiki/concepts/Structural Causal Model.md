@@ -9,7 +9,7 @@ created: 2026-06-29
 updated: 2026-06-30
 builds_on: ["[[Causal Markov Condition]]"]
 relates_to: ["[[Causal Inference]]", "[[Ladder of Causation]]", "[[Causal Discovery]]", "[[Causal Effect Estimation]]", "[[Faithfulness Condition]]", "[[Confounder]]", "[[Collider]]", "[[Mediator]]"]
-sources: ["[[Causal Inference with Large Language Model — A Survey]]"]
+sources: ["[[(2025) Causal Inference with Large Language Model — A Survey]]"]
 ---
 # Structural Causal Model
 
@@ -32,4 +32,4 @@ $$V_i = f_i(\text{pa}_i, U_i)$$
 - [[Mediator]]는 원인과 결과 사이를 잇는 중간 경로($X \rightarrow M \rightarrow Y$)를 형성하며, SCM 상에서 직접 효과와 간접 효과의 분리 분석을 가능하게 한다.
 
 ## 출처
-- [[Causal Inference with Large Language Model — A Survey]]
+- [[(2025) Causal Inference with Large Language Model — A Survey]]

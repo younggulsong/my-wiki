@@ -9,7 +9,7 @@ created: 2026-06-28
 updated: 2026-06-28
 builds_on: ["[[Self-Supervised Learning]]", "[[Transformer]]"]
 relates_to: ["[[Vision Transformer]]", "[[Embedding]]"]
-sources: ["[[From Large AI Models to Agentic AI]]"]
+sources: ["[[(2026) From Large AI Models to Agentic AI]]"]
 ---
 # Diffusion Model
 
@@ -32,5 +32,5 @@ Stable Diffusion, DALL-E, Imagen 등 현재 최고 수준의 이미지·비디�
 - [[Embedding]] 공간에서 노이즈 제거를 학습한다는 점에서 표현 학습과 깊이 연결된다.
 
 ## 출처
-- [[From Large AI Models to Agentic AI]]
+- [[(2026) From Large AI Models to Agentic AI]]
 - Ho et al. (2020) "Denoising Diffusion Probabilistic Models" — DDPM 원 논문.

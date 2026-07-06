@@ -6,9 +6,9 @@ domain: [ai]
 tags: [LLM, Anthropic, Claude, 에이전트, 코딩]
 origin: commissioned
 created: 2026-06-29
-updated: 2026-06-29
+updated: 2026-07-04
 builds_on: ["[[Transformer]]", "[[Frontier AI Models]]"]
-relates_to: ["[[Agentic AI]]", "[[Model Context Protocol (MCP)]]", "[[GPT-5]]", "[[Gemini]]"]
+relates_to: ["[[Agentic AI]]", "[[Model Context Protocol (MCP)]]", "[[GPT-5]]", "[[Gemini]]", "[[Claude Code]]", "[[Effort (Claude)]]", "[[Claude Pricing]]"]
 sources: []
 ---
 # Claude
@@ -28,6 +28,8 @@ Claude 계열은 개발자 도구 및 자율 에이전트와의 통합을 위해
 - [[Frontier AI Models]] 생태계의 주요 축을 이루는 대표 라인업이다.
 - [[Model Context Protocol (MCP)]]를 통해 에이전트 도구 생태계와 긴밀히 연동된다.
 - [[Agentic AI]] 수행에 가장 뛰어난 성과를 보이는 프론티어 모델 중 하나이다.
+- [[Claude Code]]라는 CLI 코딩 에이전트로 구현되어 실전 소프트웨어 작업에 투입된다.
+- [[Effort (Claude)]] 파라미터로 추론 깊이를, [[Claude Pricing]] 요금제로 접근권과 사용량을 조절한다.
 
 ## 출처
 - Anthropic Claude 모델 사양 및 동향.

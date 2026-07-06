@@ -9,7 +9,7 @@ created: 2026-06-28
 updated: 2026-06-28
 builds_on: ["[[Chain of Thought]]", "[[RLHF]]", "[[Scaling Laws]]"]
 relates_to: ["[[GPT]]", "[[In-Context Learning]]", "[[GRPO]]"]
-sources: ["[[From Large AI Models to Agentic AI]]"]
+sources: ["[[(2026) From Large AI Models to Agentic AI]]"]
 ---
 # Large Reasoning Model
 
@@ -28,4 +28,4 @@ LRM은 LLM 계열의 진화 방향 중 하나로, [[Scaling Laws]]가 단순 데
 - [[Agentic AI]]의 Planner로 주로 사용된다 — 느린 사고(slow thinking)로 하위 작업을 분해한다.
 
 ## 출처
-- [[From Large AI Models to Agentic AI]]
+- [[(2026) From Large AI Models to Agentic AI]]

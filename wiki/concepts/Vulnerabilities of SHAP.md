@@ -9,7 +9,7 @@ created: 2026-06-28
 updated: 2026-06-28
 builds_on: ["[[SHAP]]", "[[Explainable AI]]"]
 relates_to: ["[[Data Engineering Attack]]", "[[Bucketization]]", "[[Model-Agnostic Explanation]]", "[[Perturbation]]"]
-sources: ["[[SHAP-based Explanations are Sensitive to Feature Representation]]"]
+sources: ["[[(2025) SHAP-based Explanations are Sensitive to Feature Representation]]"]
 ---
 # Vulnerabilities of SHAP
 
@@ -34,5 +34,5 @@ SHAP가 사후(post-hoc)에 모델 입력과 출력만을 바탕으로 기여도
 - [[Explainable AI]] 시스템을 실무에 도입할 때 설명 결과만을盲信하지 않고 전처리 파이프라인과 모델 래핑 구조까지 종합적으로 검증해야 함을 시사한다.
 
 ## 출처
-- [[SHAP-based Explanations are Sensitive to Feature Representation]]
+- [[(2025) SHAP-based Explanations are Sensitive to Feature Representation]]
 - Slack et al. (2020) "Fooling LIME and SHAP: Adversarial Attacks on Post hoc Explanation Methods" — AISTATS 2020.

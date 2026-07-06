@@ -9,7 +9,7 @@ created: 2026-07-01
 updated: 2026-07-01
 builds_on: ["[[Confounder]]", "[[Collider]]"]
 relates_to: ["[[Causal Inference]]", "[[Structural Causal Model]]"]
-sources: ["[[Causal Inference with Large Language Model — A Survey]]"]
+sources: ["[[(2025) Causal Inference with Large Language Model — A Survey]]"]
 ---
 # Confounder vs Collider
 
@@ -74,4 +74,4 @@ $$X \rightarrow Z \leftarrow Y$$
 - 이 원리는 [[Backdoor Criterion]]에서 교란 경로를 차단할 변수 집단을 선택할 때 직접적으로 활용된다.
 
 ## 출처
-- [[Causal Inference with Large Language Model — A Survey]]
+- [[(2025) Causal Inference with Large Language Model — A Survey]]

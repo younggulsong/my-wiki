@@ -3,7 +3,7 @@ type: moc
 title: Semiconductor — MOC
 domain: [semiconductor]
 created: 2026-06-27
-updated: 2026-06-28
+updated: 2026-07-05
 ---
 # Semiconductor — MOC
 
@@ -27,7 +27,8 @@ updated: 2026-06-28
 
 ### 4. 첨단 패키징 & 이종 집적 (Advanced Packaging & Heterogeneous Integration)
 - 2.5D/3D 이종 집적: [[Silicon Interposer]] → [[CoWoS]] → [[Foveros]]
-- 초고밀도 인터커넥트: [[Hybrid Bonding]] → [[UCIe]] → [[Glass Substrate]]
+- 초고밀도 인터커넥트: [[Hybrid Bonding]] → [[UCIe]] → [[Glass Substrate]] ➔ [[AI Co-Physics]] (다중 물리 시뮬레이션 가속)
+
 
 ## 전체 개념 (자동)
 ```dataview

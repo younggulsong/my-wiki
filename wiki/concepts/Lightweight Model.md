@@ -9,7 +9,7 @@ created: 2026-06-29
 updated: 2026-06-29
 builds_on: ["[[Large AI Model]]"]
 relates_to: ["[[Agentic AI]]"]
-sources: ["[[From Large AI Models to Agentic AI]]"]
+sources: ["[[(2026) From Large AI Models to Agentic AI]]"]
 ---
 # Lightweight Model
 
@@ -24,4 +24,4 @@ Lightweight Model(경량화 AI 모델)은 수십~수백억 개 파라미터를 �
 - 실시간 환경 적응이 필요한 [[Agentic AI]] 시스템의 에지 노드 의사결정기로 쓰인다.
 
 ## 출처
-- [[From Large AI Models to Agentic AI]]
+- [[(2026) From Large AI Models to Agentic AI]]

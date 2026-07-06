@@ -35,4 +35,4 @@ $$P(Y \mid do(X=x)) = \sum_{z} P(Z=z \mid X=x) \sum_{x'} P(Y \mid X=x', Z=z) P(X
 - [[Do-Calculus]]는 프론트도어 공식 유도의 기초가 되는 대수 규칙(Rule 1, 2, 3)들의 조합으로 이 유도 과정을 엄밀히 증명한다.
 
 ## 출처
-- [[Causal Inference with Large Language Model — A Survey]]
+- [[(2025) Causal Inference with Large Language Model — A Survey]]

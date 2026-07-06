@@ -9,7 +9,7 @@ created: 2026-06-28
 updated: 2026-06-28
 builds_on: ["[[In-Context Learning]]", "[[RAG]]"]
 relates_to: ["[[Agentic AI]]", "[[Model Context Protocol (MCP)]]"]
-sources: ["[[From Large AI Models to Agentic AI]]"]
+sources: ["[[(2026) From Large AI Models to Agentic AI]]"]
 ---
 # Context Engineering
 
@@ -28,4 +28,4 @@ Context Engineering은 단순 프롬프트 작성(Prompt Engineering)을 **시�
 - [[Model Context Protocol (MCP)]]는 다중 에이전트 환경에서의 컨텍스트 표준화 프로토콜이다.
 
 ## 출처
-- [[From Large AI Models to Agentic AI]]
+- [[(2026) From Large AI Models to Agentic AI]]

@@ -3,6 +3,92 @@
 > 시간순 append-only 이력. 각 항목 접두사: `## [YYYY-MM-DD] <op> | <제목>`, `op ∈ {ingest, query, lint}`.
 > `grep "^## \[" log.md | tail -5` 로 최근 항목 조회. 규칙은 `WIKI_GUIDE.md` §7.2.
 
+## [2026-07-06] query | 아우라(Aura) 및 시뮬라크르(Simulacre) 미학 개념 지식화
+- 신규 개념: [[Aura]], [[Simulacre]]
+- MOC 갱신: [[Art — MOC]]
+- 세부 갱신: 발터 벤야민의 매체 이론인 아우라(원작의 일회성과 현존성, 기술 복제에 의한 붕괴와 전시가치로의 이동) 및 장 보드리야르의 포스트모던 철학인 시뮬라크르(원본 없는 복제, 초과실재의 구축과 시뮬라시옹) 개념을 현대 미학 및 매체 이론의 융합 지도로 편입.
+- [[index]] 갱신 완료.
+
+## [2026-07-05] query | TabPFN & PFN 융합 관계 서술 정교화
+- 보강 개념: [[AI Co-Physics]], [[AI-Driven Materials Discovery]], [[TabPFN]]
+- 세부 갱신: 물리학 및 자율 소재 시뮬레이션 가속에서 TabPFN이 기여하는 구체적 위상(1. TabPFN을 1차 대리 모델로 직접 활용, 2. 기반 구조인 PFN 메타학습 아키텍처를 물리 도메인에 차용)을 구분하여 위키 개념 노트의 엄밀성을 높이고, TabPFN 개념 노트에 "물리 도메인 응용 시 물리 손실(Physics Loss) 주입 우회 메커니즘" 섹션을 추가함.
+
+## [2026-07-05] query | Adaptive Gradient Balancing & NTK 개념 정리 및 지식화
+- 신규 개념: [[Adaptive Gradient Balancing]], [[Neural Tangent Kernel]]
+- 보강 개념: [[AI Co-Physics]] (역링크 추가 및 서술 보강)
+- MOC 갱신: [[AI — MOC]]
+- 세부 갱신: 다중 목적 함수를 학습할 때 발생하는 그래디언트 병리(Gradient Pathology) 현상을 해결하기 위해 손실 가중치를 제어하는 적응형 그래디언트 밸런싱과, 무한 폭 신경망의 학습 수렴 및 스펙트럴 편향 분석 도구인 신경 탄젠트 커널(NTK)의 수학적 정의와 역할을 각각 정리하여 원자적 개념 노트로 생성 및 지식화.
+- [[index]] 갱신 완료.
+
+## [2026-07-05] query | AI-Driven Materials Discovery & AI Co-Physics 최신 트렌드 지식화
+- 신규 개념: [[AI-Driven Materials Discovery]], [[AI Co-Physics]]
+- 신규 소스: [[(2023) An autonomous laboratory for the acceleration of materials discovery]], [[(2026) WarpagePINN for thermal-mechanical coupling in advanced packaging]]
+- MOC 갱신: [[AI — MOC]], [[Semiconductor — MOC]]
+- 세부 갱신: 최근 Nature/Science 등에 게재된 물리·반도체·AI 융합 최신 논문 트렌드(1번: AI 역설계와 로보틱스 자율 합성이 결합한 신소재 발견 패러다임, 4번: 물리학 기반 인공지능 PINN 모델로 반도체 및 패키징의 다중 물리 현상을 가속 예측하는 융합 프레임워크)를 정리하여 원자적 개념 노트로 생성 및 지식화. 개념 노정의 물성 근거를 고정하기 위해 2종의 소스 카드를 작성하여 양방향 링크 구조 완비. WarpagePINN 소스 카드에 열전도 및 기계적 평형 방정식(LaTeX 수식) 등 세부 수치해석 정보를 보강하고, AI Co-Physics 개념 노트에 강점(가속성), 약점(스펙트럴 편향), 주의사항(FEM/CFD 병행) 섹션을 추가 보강.
+- [[index]] 갱신 완료.
+
+## [2026-07-05] query | Seal-0 데이터셋 정리 및 지식화
+- 신규 개념: [[Seal-0]]
+- MOC 갱신: [[Dataset — MOC]]
+- 세부 갱신: 검색 증강 대형 언어 모델(SALM) 및 AI 에이전트의 정보 판별 능력을 극단적으로 평가하는 초고난도 벤치마크 데이터셋 Seal-0의 개념 정의와 핵심 특징(실제 웹 노이즈 모사, Deep Research 능력 검증, SealQA 생태계 연계)을 정리 및 위키 지식화. 평가 데이터 예시(인스타그램 상위 계정 분석, NBA 득점 기록 추적) 및 이에 대응하는 에이전트의 추론 복잡성 분석 내용을 보강.
+- [[index]] 갱신 완료.
+
+## [2026-07-05] query | 소스 카드 웹링크(url) 반영 및 가이드 개정
+- MOC/소스 관련 갱신: 기존 11개 소스 카드 파일에 실제 웹 주소(arXiv, DOI, ACL Anthology 등) 일괄 검색하여 frontmatter `url` 필드에 추가.
+- 가이드 갱신: [[WIKI_GUIDE.md]]에 로컬 raw 경로 외에도 실제 웹링크(url)를 적극적으로 명시하도록 하는 규칙 추가.
+
+## [2026-07-05] query | qwen 계열 모델 정리
+- 신규 개념: [[Qwen]]
+- 세부 갱신: 알리바바 클라우드가 개발한 오픈 가중치/API 모델 패밀리인 Qwen의 역사적 진화 단계(Qwen 1.0/1.5, Qwen 2.0/2.5, Qwen 3)와 특화 제품군(QwQ, QvQ, Qwen-VL)의 핵심 기능 및 아키텍처적 공통 특징(GQA, RoPE, SwiGLU)을 정리.
+- [[AI — MOC]] 및 [[index]] 갱신 완료.
+
+## [2026-07-05] ingest | Agents-A1
+- 신규 개념: [[Agents-A1]], [[Horizon Scaling]]
+- 소스: [[(2026) Agents-A1]] (Shanghai AI Lab, InternScience 2026)
+- 세부 갱신: 에이전트의 의사결정 시퀀스 깊이를 늘려 1조 파라미터급 모델 수준의 에이전트 태스크 성능을 달성하는 Horizon Scaling 패러다임과 이를 체현한 35B MoE(토큰당 3B 활성) 아키텍처인 Agents-A1의 3단계 학습 파이프라인 및 MTP(Multi-Token Prediction) 가속 구조를 정리.
+- [[index]] 갱신 완료.
+
+## [2026-07-04] query | Claude Code 명령어 치트시트 정리
+- 신규 개념: [[Claude Code Command Reference]] — 세션/컨텍스트, 모델/설정, 코드 워크플로, 프로젝트/메모리, 멀티 에이전트/플러그인/MCP, 진단/계정 6개 범주로 자주 쓰는 명령어를 정리
+- 보강 개념: [[Slash Command]] (신규 레퍼런스 노트 역링크 추가)
+- 세부 갱신: `claude-code-guide` 서브에이전트로 code.claude.com/docs/en/commands 전체 표를 재조사(150개 이상 확인) 후, 원자성·분량 원칙에 따라 개념 노트(Slash Command)에 욱여넣지 않고 실용 목적의 별도 레퍼런스 노트로 분리. 각 명령어를 관련 개념(Checkpoint·Auto-Compact·Permission Mode·Hook·Plugin·CLAUDE.md·Subagent·Effort·Claude Pricing·MCP)에 교차 링크.
+- [[index]] 갱신 완료.
+
+## [2026-07-04] query | Claude Code 심화 보강 (Hooks·권한 모드·플러그인·Agent SDK·체크포인트·자동 압축)
+- 신규 개념: [[Hook (Claude Code)]], [[Permission Mode (Claude Code)]], [[Plugin (Claude Code)]], [[Claude Agent SDK]], [[Checkpoint (Claude Code)]], [[Auto-Compact (Claude Code)]] (총 6종)
+- 보강 개념: [[Claude Code]] (신규 6종 링크 및 관계 서술 추가)
+- 세부 갱신: `claude-code-guide` 서브에이전트를 이어서(SendMessage) code.claude.com 공식 문서를 재조사 — 훅 이벤트·stdin/stdout JSON 스키마, 권한 규칙 문법·병합 우선순위, plugin.json·마켓플레이스 구조, Claude Agent SDK와 Claude Code의 관계, 체크포인트가 추적하지 않는 범위(Bash 부수효과), CLAUDE.md의 압축 재주입 예외를 정리. AI MOC에 "Claude Code 안전·세션 관리" 읽는 길 추가.
+- [[index]] 갱신 완료.
+
+## [2026-07-04] query | Claude Code 문서화 (슬래시 명령어·스킬·CLAUDE.md·멀티 에이전트·요금제)
+- 신규 개념: [[Claude Code]], [[Slash Command]], [[Agent Skill]], [[CLAUDE.md]], [[Subagent (Claude Code)]], [[Claude Pricing]], [[Effort (Claude)]] (총 7종)
+- 보강 개념: [[Claude]] (Claude Code·Effort·Pricing 역링크 추가)
+- 세부 갱신: `claude-code-guide` 서브에이전트로 code.claude.com 공식 문서를 조사해 슬래시 명령어 문법, SKILL.md 계층적 로딩, CLAUDE.md 임포트·우선순위, 서브에이전트 프런트매터, 구독 요금제·effort 파라미터를 정리. AI MOC에 "실전 도구(Claude Code)" 읽는 길 추가.
+- [[index]] 갱신 완료.
+
+## [2026-07-04] ingest | AI 학습용 데이터셋 아카이브 구축
+- 신규 개념: [[Common Crawl]], [[The Pile]], [[C4]], [[Stanford Alpaca]], [[UltraFeedback]], [[MS MARCO]], [[The Stack]], [[HumanEval]], [[GSM8K]], [[MATH]], [[SWE-bench]], [[ImageNet]], [[MS-COCO]], [[LAION-5B]], [[MNIST & CIFAR-10]], [[Objaverse]], [[KITTI]], [[LibriSpeech]], [[LJ Speech]], [[AudioSet]], [[VoxCeleb]], [[WebArena]], [[Open X-Embodiment]], [[MovieLens]], [[RT-1 / RT-2]], [[MIMIC-IV]], [[C-MAPSS]], [[PDB (Protein Data Bank)]], [[PubMed]] (총 29종)
+- 신규 MOC: [[Dataset — MOC]]
+- 세부 갱신: AI 데이터셋의 세계를 총망라하는 목차 및 읽는 길을 구성하고, 개별 데이터셋의 태스크, 스키마, 원문 예시 및 한계를 정량 기술하였습니다. WIKI_GUIDE에 데이터셋 동적 수집/생성 규칙을 신설했습니다.
+- [[index]] 갱신 완료.
+
+## [2026-07-04] ingest | Levels of AGI + The Shift to Agentic AI + Exploring Agentic Visual Analytics
+- 보강 개념: [[Agentic AI]] (구글 딥마인드의 5단계 AGI 레벨 및 6단계 자율성 레벨 추가), [[Multi-Agent System]] (시각분석 에이전트 4대 역할 정형화 추가)
+- source: [[(2024) Levels of AGI]] (DeepMind 2024, raw/papers/levels-of-agi-operationalizing-progress-on-the-path-to-agi.pdf)
+- source: [[(2026) The Shift to Agentic AI]] (Johnston+ OpenAI 2026, raw/papers/the-shift-to-agentic-ai-evidence-from-codex.pdf)
+- source: [[(2026) Exploring Agentic Visual Analytics]] (Luo+ TVCG 2026, raw/papers/exploring-agentic-visual-analytics.pdf)
+
+## [2026-07-04] ingest | Agentic AI in Engineering and Manufacturing + Agentic AI for Intent-Based Industrial Automation
+- 신규 개념: [[Intent-Based Automation]]
+- 보강 개념: [[Agentic AI]] (전통적 AI Agent와의 다차원적 차이 비교표 수록)
+- source: [[(2026) Agentic AI in Engineering and Manufacturing]] (Edwards+ 2026, raw/papers/agentic-ai-in-engineering-and-manufacturing.pdf)
+- source: [[(2025) Agentic AI for Intent-Based Industrial Automation]] (Romero+ 2025, raw/papers/agentic-ai-for-intent-based-industrial-automation.pdf)
+
+## [2026-07-03] ingest | The 2025 AI Agent Index
+- 신규 개념: [[Agent Card]]
+- 보강 개념: [[Agentic AI]] (실배치 3대 인터페이스 분류 및 거버넌스 투명성 보강)
+- source: [[(2026) The 2025 AI Agent Index]] (FAccT 2026, raw/papers/the-2025-ai-agent-index.pdf)
+
 ## [2026-07-01] lint | AI MOC 연결성 검토 및 수정
 - index.md 구조 버그 수정: `### 응용 · 신뢰성 · 효율화`, `### 설명가능성 (XAI)` 섹션이 `## 개념 — Semiconductor` 아래 잘못 배치되어 있던 것을 `## 개념 — AI` 하위로 이동 및 재구성 (지식 그래프·인과 KG·최적화·신뢰성·XAI로 분리)
 - AI MOC 보강: [[Hallucination]] (신뢰성 항목), [[Counterfactual Reasoning]] (Rung 3 명시), [[Confounder vs Collider]] (비교 노트) 3개 누락 개념 추가
@@ -47,12 +133,12 @@
 
 ## [2026-06-27] ingest | SHAP-based Explanations are Sensitive to Feature Representation
 - 신규 개념: [[SHAP]], [[Shapley Value]], [[Explainable AI]], [[Bucketization]], [[Data Engineering Attack]]
-- source: [[SHAP-based Explanations are Sensitive to Feature Representation]] (FAccT 2025, raw/papers/3715275.3732105.pdf)
+- source: [[(2025) SHAP-based Explanations are Sensitive to Feature Representation]] (FAccT 2025, raw/papers/3715275.3732105.pdf)
 - [[AI — MOC]] 읽는 길에 XAI 줄기 추가. 미해결 스텁: [[Cooperative Game Theory]].
 
 ## [2026-06-29] ingest | Causal Inference with Large Language Model — A Survey
 - 신규: [[Causal Inference]], [[Structural Causal Model]], [[Ladder of Causation]], [[Causal Discovery]], [[Causal Effect Estimation]], [[Counterfactual Reasoning]], [[LLM for Causal Inference]]
-- source: [[Causal Inference with Large Language Model — A Survey]] (Jing Ma, NAACL 2025 Findings, raw/papers/2025.findings-naacl.327.pdf)
+- source: [[(2025) Causal Inference with Large Language Model — A Survey]] (Jing Ma, NAACL 2025 Findings, raw/papers/2025.findings-naacl.327.pdf)
 - [[AI — MOC]] 읽는 길에 인과 추론 줄기 추가.
 
 ## [2026-06-27] lint | LaTeX 수식 및 내용 확장
@@ -64,14 +150,14 @@
 ## [2026-06-28] ingest | Agentic AI Systems in the Age of Generative Models + The Role of Agentic AI in Healthcare
 - 신규: [[ReAct]], [[Human-in-the-Loop]], [[BDI Model]], [[Agentic AI in Healthcare]]
 - 보강: [[Agentic AI]] (3층 자율성 스택, agent vs. agentic 구분)
-- source: [[Agentic AI Systems in the Age of Generative Models]] (Alva & Pandey AI Review 2026)
-- source: [[The Role of Agentic AI in Healthcare]] (Collaco+ npj Digital Medicine 2026)
+- source: [[(2026) Agentic AI Systems in the Age of Generative Models]] (Alva & Pandey AI Review 2026)
+- source: [[(2026) The Role of Agentic AI in Healthcare]] (Collaco+ npj Digital Medicine 2026)
 - Healthcare 도메인 신설: [[Healthcare — MOC]] 생성.
 
 ## [2026-06-28] ingest | From Large AI Models to Agentic AI
 - 신규: [[Agentic AI]], [[Large Reasoning Model]], [[Vision Transformer]], [[Diffusion Model]], [[World Model]], [[Multi-Agent System]], [[Context Engineering]], [[Model Context Protocol (MCP)]]
 - 보강: [[RAG]] (Graph RAG 섹션 추가)
-- source: [[From Large AI Models to Agentic AI]] (Jiang+ IEEE JSAC 2026)
+- source: [[(2026) From Large AI Models to Agentic AI]] (Jiang+ IEEE JSAC 2026)
 - [[AI — MOC]] 읽는 길에 Agentic AI·비전·생성모델 줄기 추가.
 
 ## [2026-06-27] ingest | AI 핵심 개념 일괄 작성
@@ -100,7 +186,7 @@
 
 ## [2026-06-28] ingest | RNN, Tool Use, Cooperative Game Theory 보강
 - 신규 개념: [[RNN]], [[Tool Use]], [[Cooperative Game Theory]]
-- 보강: [[Agentic AI]], [[ReAct]], [[Transformer]], [[SHAP]], [[SHAP-based Explanations are Sensitive to Feature Representation]]
+- 보강: [[Agentic AI]], [[ReAct]], [[Transformer]], [[SHAP]], [[(2025) SHAP-based Explanations are Sensitive to Feature Representation]]
 - [[index]] 및 [[AI — MOC]]에 순환·도구·공정배분 기준점 추가.
 
 ## [2026-06-28] ingest | Art — Aesthetics 섹션 초기 구축
@@ -156,6 +242,24 @@
 - 보강 노트: [[Aesthetics]], [[Mimesis]], [[Sublime]], [[Beauty]], [[Taste]]
 - 세부 갱신: 각 개념 노트의 본문 산문과 `## 관계` 섹션에 해당 미학 개념이 실제 미술사에서 어떻게 사조([[Realism]], [[Cubism]], [[Romanticism]], [[Pop Art]], [[Conceptual Art]] 등), 작가, 대표 작품과 결합하여 전개되었는지 교차 링크 및 설명 문장 추가.
 
+## [2026-06-28] ingest | trend_sensor — auto_trader (퀀트 투자 시스템)
+- source: [[trend_sensor — auto_trader]] (KRX·Upbit 퀀트 백테스트·실전 운용 시스템)
+
+## [2026-06-28] ingest | 투자 전반 지식 대규모 확장 (40개 신규)
+- **시장 이론**: [[Efficient Market Hypothesis]], [[Reflexivity]], [[Risk Premium]], [[Behavioral Finance]], [[Alpha]]
+- **포트폴리오 이론**: [[Modern Portfolio Theory]], [[Asset Allocation]], [[Diversification]], [[Correlation]], [[Rebalancing]]
+- **전략 계보**: [[Value Investing]], [[Growth Investing]], [[Momentum Investing]], [[Trend Following]], [[Mean Reversion]], [[Shannon's Demon]] (연결 보강)
+- **밸류에이션**: [[Intrinsic Value]], [[Discounted Cash Flow]], [[Free Cash Flow]], [[Price-to-Earnings Ratio]], [[Return on Equity]]
+- **기업 분석**: [[Economic Moat]], [[Capital Allocation]], [[Market Capitalization]]
+- **성과 지표**: [[Sharpe Ratio]], [[Real Return]]
+- **리스크 관리**: [[Beta]], [[Volatility (Finance)]], [[Stop Loss]], [[Leverage]], [[Liquidity]]
+- **포지션 관리**: [[Position Sizing]], [[Kelly Criterion]]
+- **행동 경제학**: [[Loss Aversion]], [[Herding]], [[Overconfidence]]
+- **매크로**: [[Business Cycle]], [[Interest Rate]], [[Inflation]], [[Yield Curve]], [[Market Cycle]]
+- **장기 원칙**: [[Compound Interest]], [[Dollar Cost Averaging]], [[Margin of Safety]]
+- **기타**: [[Short Selling]]
+
+
 ## [2026-06-28] ingest | Semiconductor 28개 전 개념 노트 대규모 확장 구축 (100% 노드 완비)
 - **소자 스케일링**: [[MOSFET]], [[Short-Channel Effects]], [[DIBL]], [[Subthreshold Swing]], [[FinFET]], [[2D Materials]], [[TFET]], [[FeFET]]
 - **선단 미세 공정**: [[EUV]], [[Multi-Patterning]], [[DSA]], [[ALD]], [[ALE]], [[HAR Etching]], [[HKMG]], [[Ruthenium Interconnect]]
@@ -179,7 +283,7 @@
 
 ## [2026-06-29] ingest | LAM 5가지 유형 체계화 (From Large AI Models to Agentic AI 기반)
 - 신규 개념 노트: [[Large AI Model]], [[Large Language Model]], [[Large Vision Model]], [[Large Multimodal Model]], [[Lightweight Model]]
-- 보강 노트/소스: [[Large Reasoning Model]], [[From Large AI Models to Agentic AI]]
+- 보강 노트/소스: [[Large Reasoning Model]], [[(2026) From Large AI Models to Agentic AI]]
 - 내용: LAM을 기능과 데이터 모달리티 및 구동 리소스 환경에 따라 5가지 핵심 유형(LLM, LVM, LMM, LRM, Lightweight)으로 체계화하여 위키 노드로 정립.
 - [[index.md]] 갱신 완료.
 

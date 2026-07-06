@@ -34,4 +34,4 @@ IPW는 성향 점수 매칭(PSM)과 달리 매칭 과정에서 탈락하는 샘�
 - [[Causal Effect Estimation]]은 IPW와 같은 가중치 기반 편향 보정 수식을 포함하는 넓은 범위의 인과 효과 산출 과제를 대변한다.
 
 ## 출처
-- [[Causal Inference with Large Language Model — A Survey]]
+- [[(2025) Causal Inference with Large Language Model — A Survey]]

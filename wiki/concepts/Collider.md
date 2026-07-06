@@ -9,7 +9,7 @@ created: 2026-06-30
 updated: 2026-06-30
 builds_on: []
 relates_to: ["[[Confounder]]", "[[Structural Causal Model]]", "[[Mediator]]", "[[Confounder vs Collider]]"]
-sources: ["[[Causal Inference with Large Language Model — A Survey]]"]
+sources: ["[[(2025) Causal Inference with Large Language Model — A Survey]]"]
 ---
 # Collider
 
@@ -29,4 +29,4 @@ $$X \rightarrow C \leftarrow Y$$
 - [[Mediator]]와 마찬가지로 인과 흐름 상 뒤쪽 시점에 위치하지만, 매개변수는 하나의 인과 경로 중간에 있는 다리인 반면 충돌변수는 서로 다른 두 경로의 종착지가 만나는 교차점이다.
 
 ## 출처
-- [[Causal Inference with Large Language Model — A Survey]]
+- [[(2025) Causal Inference with Large Language Model — A Survey]]

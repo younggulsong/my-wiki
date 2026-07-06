@@ -48,4 +48,4 @@ $$\beta_{Wald} = \frac{\mathbb{E}[Y \mid Z=1] - \mathbb{E}[Y \mid Z=0]}{\mathbb{
 - [[Structural Causal Model]]은 도구변수가 갖는 세 가지 주요 핵심 가정을 인과 DAG 상에서 경로 차단 조건으로 엄밀하게 도식화하고 분석한다.
 
 ## 출처
-- [[Causal Inference with Large Language Model — A Survey]]
+- [[(2025) Causal Inference with Large Language Model — A Survey]]

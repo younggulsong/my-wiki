@@ -8,7 +8,7 @@ origin: commissioned
 created: 2026-06-27
 updated: 2026-06-27
 relates_to: ["[[SHAP]]", "[[Data Engineering Attack]]"]
-sources: ["[[SHAP-based Explanations are Sensitive to Feature Representation]]"]
+sources: ["[[(2025) SHAP-based Explanations are Sensitive to Feature Representation]]"]
 ---
 # Bucketization
 
@@ -23,4 +23,4 @@ sources: ["[[SHAP-based Explanations are Sensitive to Feature Representation]]"]
 - 구간 경계를 베이지안 최적화로 고르면 [[Data Engineering Attack]]의 도구가 된다.
 
 ## 출처
-- [[SHAP-based Explanations are Sensitive to Feature Representation]]
+- [[(2025) SHAP-based Explanations are Sensitive to Feature Representation]]

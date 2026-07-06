@@ -9,7 +9,7 @@ created: 2026-06-29
 updated: 2026-06-29
 builds_on: ["[[Scaling Laws]]"]
 relates_to: ["[[Large Language Model]]", "[[Large Vision Model]]", "[[Large Multimodal Model]]", "[[Large Reasoning Model]]", "[[Lightweight Model]]", "[[Agentic AI]]"]
-sources: ["[[From Large AI Models to Agentic AI]]"]
+sources: ["[[(2026) From Large AI Models to Agentic AI]]"]
 ---
 # Large AI Model
 
@@ -29,4 +29,4 @@ Large AI Model(LAM)은 기존의 단순 수동적 응답 구조에서 능동적 
 - [[Large Reasoning Model]]은 LAM 중에서도 에이전트의 핵심 지능인 Planner 역할을 전담한다.
 
 ## 출처
-- [[From Large AI Models to Agentic AI]]
+- [[(2026) From Large AI Models to Agentic AI]]

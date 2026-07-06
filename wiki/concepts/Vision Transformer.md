@@ -9,7 +9,7 @@ created: 2026-06-28
 updated: 2026-06-28
 builds_on: ["[[Transformer]]", "[[Positional Encoding]]", "[[Embedding]]"]
 relates_to: ["[[Diffusion Model]]", "[[Multi-Head Attention]]"]
-sources: ["[[From Large AI Models to Agentic AI]]"]
+sources: ["[[(2026) From Large AI Models to Agentic AI]]"]
 ---
 # Vision Transformer
 
@@ -29,5 +29,5 @@ ViT는 Large Vision Model(LVM)과 Large Multimodal Model(LMM)의 핵심 시각 �
 - [[Diffusion Model]]의 DiT 변형에서 U-Net을 대체하는 백본으로 쓰인다.
 
 ## 출처
-- [[From Large AI Models to Agentic AI]]
+- [[(2026) From Large AI Models to Agentic AI]]
 - Dosovitskiy et al. (2020) "An Image is Worth 16x16 Words" — ViT 원 논문.

@@ -27,5 +27,5 @@ Tool Use는 에이전트가 자신이 할 수 없는 일을 외부 시스템에 
 - [[Human-in-the-Loop]]는 위험한 도구 실행을 사람이 끊어주는 안전장치다.
 
 ## 출처
-- [[Agentic AI Systems in the Age of Generative Models]]
-- [[From Large AI Models to Agentic AI]]
+- [[(2026) Agentic AI Systems in the Age of Generative Models]]
+- [[(2026) From Large AI Models to Agentic AI]]

@@ -10,7 +10,7 @@ updated: 2026-06-27
 builds_on: ["[[Bucketization]]"]
 relates_to: ["[[SHAP]]", "[[Explainable AI]]"]
 contradicts: ["[[SHAP]]"]
-sources: ["[[SHAP-based Explanations are Sensitive to Feature Representation]]"]
+sources: ["[[(2025) SHAP-based Explanations are Sensitive to Feature Representation]]"]
 ---
 # Data Engineering Attack
 
@@ -28,4 +28,4 @@ sources: ["[[SHAP-based Explanations are Sensitive to Feature Representation]]"]
 - 모델 편향을 다루는 기존 적대적 공격과 달리, *합법적으로 보이는 평범한 전처리*만으로 설명을 조작한다는 점이 새롭다.
 
 ## 출처
-- [[SHAP-based Explanations are Sensitive to Feature Representation]]
+- [[(2025) SHAP-based Explanations are Sensitive to Feature Representation]]

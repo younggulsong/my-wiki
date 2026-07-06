@@ -9,7 +9,7 @@ created: 2026-06-29
 updated: 2026-06-30
 builds_on: ["[[Structural Causal Model]]"]
 relates_to: ["[[Causal Inference]]", "[[Counterfactual Reasoning]]", "[[Causal Effect Estimation]]", "[[Causal Discovery]]", "[[LLM for Causal Inference]]", "[[Potential Outcomes Framework]]"]
-sources: ["[[Causal Inference with Large Language Model — A Survey]]"]
+sources: ["[[(2025) Causal Inference with Large Language Model — A Survey]]"]
 ---
 # Ladder of Causation
 
@@ -35,4 +35,4 @@ sources: ["[[Causal Inference with Large Language Model — A Survey]]"]
 - [[Counterfactual Reasoning]]은 인과의 사다리에서 가장 난이도가 높은 Rung 3(반사실)에 완벽히 대응하는 추론 기법이다.
 
 ## 출처
-- [[Causal Inference with Large Language Model — A Survey]]
+- [[(2025) Causal Inference with Large Language Model — A Survey]]

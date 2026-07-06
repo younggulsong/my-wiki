@@ -8,7 +8,7 @@ origin: commissioned
 created: 2026-06-27
 updated: 2026-06-27
 relates_to: ["[[Explainable AI]]", "[[SHAP]]"]
-sources: ["[[SHAP-based Explanations are Sensitive to Feature Representation]]"]
+sources: ["[[(2025) SHAP-based Explanations are Sensitive to Feature Representation]]"]
 ---
 # Shapley Value
 
@@ -57,4 +57,4 @@ $$\phi_i = \sum_{S \subseteq F \setminus \{i\}} \frac{|S|!\;(|F| - |S| - 1)!}{|F
 
 ## 출처
 - Shapley, L.S. (1953) "A Value for n-Person Games" — 원 논문.
-- [[SHAP-based Explanations are Sensitive to Feature Representation]]
+- [[(2025) SHAP-based Explanations are Sensitive to Feature Representation]]

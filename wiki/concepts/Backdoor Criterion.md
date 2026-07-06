@@ -36,4 +36,4 @@ $$P(Y \mid do(X=x)) = \sum_{z} P(Y \mid X=x, Z=z) P(Z=z)$$
 - [[Do-Calculus]]의 제2법칙(동작과 관찰의 교환 가능성)은 백도어 조정을 성립시키는 수학적 대수 구조를 직접 뒷받침한다.
 
 ## 출처
-- [[Causal Inference with Large Language Model — A Survey]]
+- [[(2025) Causal Inference with Large Language Model — A Survey]]

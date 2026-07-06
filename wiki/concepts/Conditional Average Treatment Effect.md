@@ -28,4 +28,4 @@ CATE는 흔히 이질적 처치 효과(Heterogeneous Treatment Effects, HTE)를 
 - [[Propensity Score]]는 공변량 차이로 인한 선택 편향을 차단하기 위해 CATE 추정 알고리즘(예: Doubly Robust Learner 등)에 핵심적인 가중치 정보로 통합된다.
 
 ## 출처
-- [[Causal Inference with Large Language Model — A Survey]]
+- [[(2025) Causal Inference with Large Language Model — A Survey]]

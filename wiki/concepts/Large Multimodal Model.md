@@ -9,7 +9,7 @@ created: 2026-06-29
 updated: 2026-06-29
 builds_on: ["[[Large Language Model]]", "[[Large Vision Model]]", "[[Embedding]]"]
 relates_to: ["[[Large AI Model]]", "[[Gemini]]", "[[Claude]]", "[[Agentic AI]]"]
-sources: ["[[From Large AI Models to Agentic AI]]"]
+sources: ["[[(2026) From Large AI Models to Agentic AI]]"]
 ---
 # Large Multimodal Model
 
@@ -24,4 +24,4 @@ Large Multimodal Model(LMM)은 텍스트에 한정되었던 언어 모델의 한
 - [[Gemini]] 및 [[Claude]] 등 최신 프론티어 모델([[Frontier AI Models]])의 표준 아키텍처 형태다.
 
 ## 출처
-- [[From Large AI Models to Agentic AI]]
+- [[(2026) From Large AI Models to Agentic AI]]
